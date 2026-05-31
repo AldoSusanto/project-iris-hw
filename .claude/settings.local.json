@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn *)",
+      "Bash(java -version)",
+      "Bash(brew list *)",
+      "Bash(find / -name 'mvn' -type f)",
+      "Bash(brew install *)",
+      "Bash(gradle -v)",
+      "Read(//private/tmp/**)",
+      "Bash(curl -fsSL -o gradle-8.12-bin.zip https://services.gradle.org/distributions/gradle-8.12-bin.zip)",
+      "Bash(unzip -q -o gradle-8.12-bin.zip)",
+      "Read(//tmp/**)",
+      "Bash(/tmp/gradle-8.12/bin/gradle -v)",
+      "Bash(/tmp/gradle-8.12/bin/gradle wrapper *)",
+      "Bash(./gradlew classes *)",
+      "Bash(timeout 90 ./gradlew bootRun)",
+      "Bash(tee /tmp/iris-bootrun.log)",
+      "mcp__ide__getDiagnostics",
+      "Bash(./gradlew clean *)",
+      "Bash(./mvnw -q compile)",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('menu.json'\\)\\);print\\(list\\(d.keys\\(\\)\\)\\)\")",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('venues.json'\\)\\);print\\(type\\(d\\).__name__, \\(list\\(d.keys\\(\\)\\) if isinstance\\(d,dict\\) else len\\(d\\)\\)\\)\")",
+      "Bash(timeout 90 ./mvnw -q spring-boot:run)",
+      "Bash(timeout 120 ./mvnw spring-boot:run)",
+      "Bash(./mvnw spring-boot:run)",
+      "Bash(echo \"started pid $!\")"
+    ]
+  }
+}

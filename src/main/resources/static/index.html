@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0807">
+<title>Iris · Holywings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,330..640;1,9..144,360..600&family=Barlow+Semi+Condensed:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-0:#0b0807;            /* near-black, warm */
+    --bg-1:#160d0b;            /* charcoal */
+    --bg-ox:#23100c;           /* oxblood undertone */
+    --gold:#e6c16b;            /* liquid gold */
+    --gold-bright:#f6dd9c;     /* highlight */
+    --gold-deep:#b8862f;       /* shadow gold */
+    --cream:#f1e6d2;           /* Iris's warm text, reads as glowing gold */
+    --guest:#d8c6b2;           /* quiet guest murmur, confident not faint */
+    --muted:#7a6a5d;
+    --talk:clamp(1.02rem,.96rem + .42vw,1.24rem);  /* one reading size shared by Iris + guest */
+    --serif:"Fraunces",Georgia,"Times New Roman",serif;
+    --sans:"Barlow Semi Condensed",Avenir,sans-serif;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:var(--sans);
+    color:var(--cream);
+    background:
+      radial-gradient(120% 90% at 50% -10%, var(--bg-ox) 0%, transparent 55%),
+      radial-gradient(140% 120% at 80% 110%, #1c0f0c 0%, transparent 60%),
+      linear-gradient(180deg, var(--bg-1) 0%, var(--bg-0) 60%, #060403 100%);
+    background-attachment:fixed;
+    overflow:hidden;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  /* drifting warm bloom, like light spilling from offscreen */
+  .bloom{
+    position:fixed; inset:-30vmax;
+    background:
+      radial-gradient(42vmax 42vmax at 28% 24%, rgba(232,190,96,.32), transparent 60%),
+      radial-gradient(34vmax 34vmax at 76% 68%, rgba(190,60,42,.22), transparent 62%);
+    filter:blur(42px) saturate(126%);
+    opacity:.96; z-index:0; pointer-events:none;
+    animation:drift 26s ease-in-out infinite alternate;
+    will-change:transform;
+  }
+  @keyframes drift{
+    0%{transform:translate3d(-3%,-2%,0) scale(1.02) rotate(0deg)}
+    50%{transform:translate3d(4%,3%,0) scale(1.08) rotate(2deg)}
+    100%{transform:translate3d(-2%,4%,0) scale(1.04) rotate(-1.5deg)}
+  }
+
+  /* filmic grain */
+  .grain{
+    position:fixed; inset:0; z-index:2; pointer-events:none;
+    opacity:.05; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    animation:grainShift 3.2s steps(3) infinite;
+  }
+  @keyframes grainShift{
+    0%{transform:translate(0,0)}33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-3%)}100%{transform:translate(0,0)}
+  }
+
+  .stage{
+    position:relative; z-index:1;
+    height:100dvh; height:100vh;
+    display:flex; flex-direction:column;
+    width:min(720px,100%); margin:0 auto;
+    padding:max(20px,env(safe-area-inset-top)) 24px max(18px,env(safe-area-inset-bottom));
+  }
+
+  /* persistent signature / brand */
+  .brand{
+    flex:0 0 auto; text-align:center; padding:6px 0 30px;
+    opacity:0; transform:translateY(-6px);
+    transition:opacity 1.4s ease 0.3s, transform 1.4s ease 0.3s;
+  }
+  body.lit .brand{opacity:1; transform:none}
+  .brand .lockup{display:inline-flex; align-items:center; gap:13px}
+  .brand .logo{
+    display:block; height:42px; width:auto; margin:0;
+    opacity:.95;
+    filter:drop-shadow(0 0 12px rgba(230,193,107,.22));
+  }
+  .brand .name{
+    display:block;
+    font-family:var(--serif); font-weight:600; font-style:italic;
+    font-variation-settings:"opsz" 144,"SOFT" 0,"WONK" 0;
+    font-size:2rem; letter-spacing:.01em; color:var(--gold-bright); line-height:1;
+    text-shadow:0 0 18px rgba(230,193,107,.45),0 0 2px rgba(246,221,156,.6);
+  }
+  .brand .tagline{
+    display:block; font-family:var(--serif); font-style:italic; font-weight:400;
+    font-variation-settings:"opsz" 40;
+    font-size:1.06rem; line-height:1.4; letter-spacing:.008em;
+    color:#d2c0ac; margin:10px auto 0; white-space:nowrap;
+  }
+
+  /* conversation: vertically centered during the opening beat, then anchored to flow */
+  .conversation{
+    flex:1 1 auto; overflow-y:auto; overflow-x:hidden;
+    display:flex; flex-direction:column; justify-content:center;
+    gap:15px; padding:16px 2px;
+    scrollbar-width:thin; scrollbar-color:rgba(230,193,107,.3) transparent;
+    transition:justify-content .8s ease;
+  }
+  .conversation::-webkit-scrollbar{width:6px}
+  .conversation::-webkit-scrollbar-thumb{background:rgba(230,193,107,.28);border-radius:6px}
+  body.ready .conversation{justify-content:flex-start}
+
+  .turn{max-width:100%; animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+
+  /* Iris speaks in glowing gold lines, editorial serif, to the left */
+  .turn.iris{align-self:flex-start; max-width:40ch; padding-left:16px;
+    border-left:1px solid rgba(230,193,107,.32)}
+  .turn.iris .kicker{
+    display:block; font-family:var(--serif); font-weight:600; font-style:normal;
+    font-variation-settings:"opsz" 144;
+    font-size:.95rem; letter-spacing:.26em; text-transform:uppercase;
+    color:var(--gold); margin-bottom:7px;
+    text-shadow:0 0 16px rgba(230,193,107,.28);
+  }
+  .turn.iris .line{
+    font-family:var(--serif); font-weight:400;
+    font-variation-settings:"opsz" 40,"SOFT" 0,"WONK" 0;
+    font-size:var(--talk);
+    line-height:1.5; letter-spacing:.006em;
+    color:var(--cream);
+    background:linear-gradient(180deg,#fff6e6 0%,var(--cream) 42%,#ecd6a4 100%);
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 0 24px rgba(230,193,107,.10);
+    white-space:pre-wrap;
+  }
+  .turn.iris .line + .line{margin-top:.72em}
+
+  /* the opener: a one-time entrance, not a chat turn. Centered, no kicker, no hairline. */
+  .turn.iris.opener{
+    align-self:center; text-align:center; max-width:58ch; width:100%;
+    padding-left:0; border-left:none;
+    animation:rise 1.5s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .turn.iris.opener .kicker{display:none}
+  .turn.iris.opener .line{font-size:clamp(1.04rem,.96rem + .42vw,1.28rem);line-height:1.5}
+
+  /* Guest murmurs, quiet condensed sans, tucked right */
+  .turn.guest{align-self:flex-end; max-width:30ch; text-align:right}
+  .turn.guest p{
+    font-family:var(--serif); font-weight:400;
+    font-variation-settings:"opsz" 36;
+    font-size:var(--talk); line-height:1.5; letter-spacing:.004em;
+    color:var(--guest); font-style:italic;
+  }
+  .turn.guest p::before{content:"“"; opacity:.5}
+  .turn.guest p::after{content:"”"; opacity:.5}
+
+  /* recovery line, still in voice */
+  .turn.iris.recover .line{background:none;-webkit-text-fill-color:initial;color:var(--cream);opacity:.92;font-style:italic}
+  .retry{
+    margin-top:12px; background:none; border:1px solid rgba(230,193,107,.4);
+    color:var(--gold); font-family:var(--sans); font-size:.7rem; letter-spacing:.18em;
+    text-transform:uppercase; padding:7px 16px; border-radius:2px; cursor:pointer;
+    transition:background .3s,box-shadow .3s;
+  }
+  .retry:hover,.retry:focus-visible{background:rgba(230,193,107,.12);box-shadow:0 0 18px rgba(230,193,107,.3);outline:none}
+
+  /* typing shimmer: she's considering */
+  .thinking{align-self:flex-start; padding-left:16px; border-left:1px solid rgba(230,193,107,.2)}
+  .thinking .shine{
+    font-family:var(--serif); font-style:italic; font-weight:400;
+    font-variation-settings:"opsz" 40;
+    font-size:1.12rem; letter-spacing:.02em;
+    background:linear-gradient(100deg,rgba(184,134,47,.35) 20%,var(--gold-bright) 50%,rgba(184,134,47,.35) 80%);
+    background-size:220% 100%;
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:shimmer 2.1s linear infinite;
+  }
+  @keyframes shimmer{0%{background-position:120% 0}100%{background-position:-120% 0}}
+
+  /* input docked at the bottom, a reservation line not a search bar */
+  .reservation{
+    flex:0 0 auto; display:flex; align-items:center; gap:14px;
+    padding-top:16px; margin-top:6px;
+    border-top:1px solid rgba(230,193,107,.14);
+    opacity:0; transform:translateY(16px); pointer-events:none;
+    transition:opacity 1s ease, transform 1s ease;
+  }
+  body.ready .reservation{opacity:1; transform:none; pointer-events:auto}
+  .reservation.busy{opacity:.55}
+  .field{position:relative; flex:1 1 auto}
+  #msg{
+    width:100%; background:transparent; border:none;
+    border-bottom:1px solid rgba(230,193,107,.28);
+    color:var(--cream); font-family:var(--serif); font-weight:400;
+    font-variation-settings:"opsz" 40;
+    font-size:1.22rem; letter-spacing:.006em; padding:11px 2px 12px;
+    transition:border-color .35s, box-shadow .35s;
+  }
+  #msg::placeholder{color:var(--muted); font-style:italic; letter-spacing:.012em}
+  /* rotating example prompts: a visual overlay only (real input keeps its label/placeholder) */
+  .ghost{
+    position:absolute; left:2px; right:2px; top:50%; transform:translateY(-50%);
+    pointer-events:none; overflow:hidden; white-space:nowrap; text-overflow:ellipsis;
+    font-family:var(--serif); font-style:italic; font-weight:400;
+    font-variation-settings:"opsz" 40;
+    font-size:1.22rem; letter-spacing:.012em; color:var(--muted);
+    opacity:1; transition:opacity .55s ease;
+  }
+  #msg:focus{outline:none; border-bottom-color:var(--gold);
+    box-shadow:0 12px 26px -16px rgba(230,193,107,.55)}
+  #msg:disabled{opacity:.6}
+  .send{
+    flex:0 0 auto; width:46px; height:46px; border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,var(--gold-bright),var(--gold) 45%,var(--gold-deep) 100%);
+    border:none; cursor:pointer; color:#2a1804; font-size:1.15rem; line-height:1;
+    display:grid; place-items:center;
+    box-shadow:0 0 0 1px rgba(246,221,156,.5),0 6px 20px -6px rgba(230,193,107,.7);
+    transition:transform .25s, box-shadow .35s, opacity .3s;
+  }
+  .send:hover,.send:focus-visible{transform:translateY(-1px) scale(1.04);
+    box-shadow:0 0 0 1px rgba(246,221,156,.7),0 0 26px rgba(230,193,107,.6);outline:none}
+  .send:active{transform:scale(.96)}
+  .send:disabled{opacity:.4; cursor:default; box-shadow:none}
+  .send svg{width:18px;height:18px;display:block}
+
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  @media (max-width:560px){
+    .stage{padding:max(14px,env(safe-area-inset-top)) 26px max(14px,env(safe-area-inset-bottom))}
+    .turn.iris,.turn.iris.opener{max-width:100%}
+    .turn.guest{max-width:80%}
+    .conversation{gap:14px}
+    .brand .lockup{gap:10px}
+    .brand .logo{height:36px}
+    .brand .name{font-size:1.8rem}
+    .brand .tagline{white-space:normal; font-size:.96rem; max-width:30ch}
+    #msg{font-size:1.08rem}
+    .ghost{font-size:.9rem}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .bloom,.grain{animation:none}
+    .turn,.turn.iris.opener{animation:none}
+    .thinking .shine{animation:none;-webkit-text-fill-color:var(--gold)}
+    .brand,.reservation,.conversation{transition:none}
+    .ghost{transition:none}
+  }
+</style>
+</head>
+<body>
+  <div class="bloom" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="stage">
+    <header class="brand">
+      <span class="lockup">
+        <img class="logo" src="/hw-logo.webp" alt="Holywings" width="46" height="40">
+        <span class="name">Iris</span>
+      </span>
+      <span class="tagline">Your host for the night. Tell me the vibe, I'll find your table.</span>
+    </header>
+
+    <section id="conversation" class="conversation" aria-live="polite" aria-atomic="false" aria-label="Conversation with Iris" role="log"></section>
+
+    <form id="reservation" class="reservation" autocomplete="off">
+      <div class="field">
+        <label class="visually-hidden" for="msg">Tell me about your night</label>
+        <input id="msg" name="msg" type="text" placeholder="Tell me about your night…" autocomplete="off" enterkeyhint="send" maxlength="600">
+        <span class="ghost" id="ghost" aria-hidden="true">Tell me about your night…</span>
+      </div>
+      <button class="send" id="send" type="submit" aria-label="Send to Iris">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </form>
+  </main>
+
+<script>
+(function(){
+  "use strict";
+  var ENDPOINT = "/api/chat";
+  var RECOVER = "Apologies, the line crackled for a moment there. Say that again?";
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var convo = document.getElementById("conversation");
+  var form  = document.getElementById("reservation");
+  var input = document.getElementById("msg");
+  var send  = document.getElementById("send");
+  var ghost = document.getElementById("ghost");
+
+  // The client owns the transcript; the server is stateless and gets the whole array each turn.
+  var messages = [];
+  var busy = false;
+
+  function delay(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+
+  function scrollToNewest(){
+    if(document.body.classList.contains("ready")){
+      requestAnimationFrame(function(){ convo.scrollTop = convo.scrollHeight; });
+    }
+  }
+
+  // Split Iris's text into paragraph lines so each lands like a spoken beat.
+  function renderIris(text, opts){
+    opts = opts || {};
+    var turn = document.createElement("div");
+    turn.className = "turn iris" + (opts.opener ? " opener" : "") + (opts.recover ? " recover" : "");
+    var kicker = document.createElement("span");
+    kicker.className = "kicker";
+    kicker.textContent = "Iris";
+    turn.appendChild(kicker);
+    String(text).split(/\n{2,}/).forEach(function(para){
+      var p = para.trim();
+      if(!p) return;
+      var line = document.createElement("p");
+      line.className = "line";
+      line.textContent = p;
+      turn.appendChild(line);
+    });
+    convo.appendChild(turn);
+    scrollToNewest();
+    return turn;
+  }
+
+  function renderGuest(text){
+    var turn = document.createElement("div");
+    turn.className = "turn guest";
+    var p = document.createElement("p");
+    p.textContent = text;
+    turn.appendChild(p);
+    convo.appendChild(turn);
+    scrollToNewest();
+  }
+
+  var thinkingEl = null;
+  function showThinking(){
+    if(thinkingEl) return;
+    thinkingEl = document.createElement("div");
+    thinkingEl.className = "thinking";
+    thinkingEl.setAttribute("aria-label","Iris is considering");
+    thinkingEl.innerHTML = '<span class="shine">considering…</span>';
+    convo.appendChild(thinkingEl);
+    scrollToNewest();
+  }
+  function hideThinking(){ if(thinkingEl){ thinkingEl.remove(); thinkingEl = null; } }
+
+  function setBusy(state){
+    busy = state;
+    input.disabled = state;
+    send.disabled = state;
+    form.classList.toggle("busy", state);
+  }
+
+  // POST the whole transcript. Success = HTTP ok + reply present + ok !== false (success omits ok).
+  function postChat(){
+    return fetch(ENDPOINT, {
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({messages: messages})
+    }).then(function(r){
+      return r.json().catch(function(){ return null; }).then(function(data){
+        var success = r.ok && data && typeof data.reply === "string" && data.ok !== false;
+        return { success: success, reply: data ? data.reply : null };
+      });
+    }).catch(function(){ return { success:false, reply:null }; });
+  }
+
+  function showRecover(serverLine, isOpener){
+    var line = serverLine || RECOVER;
+    var turn = renderIris(line, { recover:true });
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "retry";
+    btn.textContent = "Try again";
+    btn.addEventListener("click", function(){
+      turn.remove();
+      exchange(isOpener);
+    });
+    turn.appendChild(btn);
+    scrollToNewest();
+  }
+
+  // One round trip. isOpener drives the held-beat opening choreography.
+  function exchange(isOpener){
+    setBusy(true);
+    showThinking();
+    var minBeat = reduceMotion ? 150 : (isOpener ? 1300 : 450);
+    return Promise.all([postChat(), delay(minBeat)]).then(function(out){
+      var res = out[0];
+      hideThinking();
+      if(res.success){
+        messages.push({ role:"iris", text:res.reply });
+        renderIris(res.reply, { opener:isOpener });
+        if(isOpener){ holdThenReady(); } else { setBusy(false); }
+      } else {
+        showRecover(res.reply, isOpener);
+        // Do NOT push a turn on failure: the transcript stays clean so a retry resends correctly.
+        becomeReady();
+        setBusy(false);
+        if(!isOpener){ input.focus(); }
+      }
+    });
+  }
+
+  // After the opener has had its centered, held moment, settle the room in.
+  function holdThenReady(){
+    var hold = reduceMotion ? 200 : 2200;
+    setTimeout(function(){
+      becomeReady();
+      setBusy(false);
+      // Intentionally do NOT auto-focus here: leaving the field at rest lets the rotating example
+      // prompts (feature) play and avoids forcing the mobile keyboard up on entrance.
+    }, hold);
+  }
+
+  function becomeReady(){
+    if(!document.body.classList.contains("ready")){
+      document.body.classList.add("ready");
+      scrollToNewest();
+    }
+  }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var text = input.value.trim();
+    if(!text || busy) return;
+    input.value = "";
+    messages.push({ role:"guest", text:text });
+    renderGuest(text);
+    exchange(false);
+  });
+
+  // ---- Rotating example prompts (pure UI sugar; never touches messages, input.value, or the API) ----
+  // A visual overlay (#ghost) cycles example prompts while the field is empty and unfocused, to teach
+  // what the guest can say. The real <input> keeps its label + native placeholder for no-JS / a11y.
+  var EXAMPLES = [
+    "Tell me about your night…",
+    "it's my girlfriend's birthday and i want to do something nice",
+    "me and the guys want to go out and get a bit wild this weekend",
+    "first date, trying not to mess it up — somewhere cool but not too much",
+    "honestly just want a good drink somewhere after a rough week",
+    "taking a client out, need it to look impressive",
+    "it's my friend's bachelor party and we want a proper night",
+    "small group, someone got promoted, we want to celebrate",
+    "anniversary dinner, want somewhere romantic but still lively",
+    "visiting from out of town, show me where the night people go",
+    "big birthday bash, like 15 of us, we want to dance"
+  ];
+  var RESTING = EXAMPLES[0];
+  var ghostIdx = 0;
+  var ghostTimer = null;
+
+  function ghostVisibleNow(){ return !input.value && document.activeElement !== input; }
+
+  function startGhostRotation(){
+    if(reduceMotion || ghostTimer) return;            // reduced motion: show one example, no cycling
+    ghostTimer = setInterval(function(){
+      if(!ghostVisibleNow()) return;                  // safety: never animate while focused/typing
+      ghost.style.opacity = "0";
+      setTimeout(function(){
+        ghostIdx = (ghostIdx + 1) % EXAMPLES.length;
+        ghost.textContent = EXAMPLES[ghostIdx];
+        if(ghostVisibleNow()) ghost.style.opacity = "1";
+      }, 480);
+    }, 3800);
+  }
+  function stopGhostRotation(){ if(ghostTimer){ clearInterval(ghostTimer); ghostTimer = null; } }
+
+  function initGhost(){
+    input.placeholder = "";                           // JS present: the ghost shows the hint instead
+    if(reduceMotion){ ghostIdx = 1; ghost.textContent = EXAMPLES[1]; }
+    ghost.style.opacity = "1";
+    input.addEventListener("focus", function(){
+      stopGhostRotation();
+      ghost.style.opacity = "0";
+      input.placeholder = RESTING;                    // static, calm hint while they're typing
+    });
+    input.addEventListener("blur", function(){
+      input.placeholder = "";
+      if(!input.value){ ghost.style.opacity = "1"; startGhostRotation(); }
+    });
+    input.addEventListener("input", function(){
+      ghost.style.opacity = input.value ? "0" : "1";
+    });
+    startGhostRotation();
+  }
+
+  // First contact: light the room, then ask the stateless server for the opener (empty transcript).
+  function boot(){
+    requestAnimationFrame(function(){ document.body.classList.add("lit"); });
+    initGhost();
+    exchange(true);
+  }
+  boot();
+})();
+</script>
+</body>
+</html>

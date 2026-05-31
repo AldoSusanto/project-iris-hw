@@ -1,0 +1,1245 @@
+{
+  "_meta": {
+    "purpose": "Menu items per venue for Iris RAG-lite. Keyed by the SAME venue id as venues.json.",
+    "rules": [
+      "~6 items per venue (lean, to keep prompt context tight). Prices are SOFT — Iris always says 'prices may change'.",
+      "good_for + tags are the MATCHING keys; they are free-text/descriptive (NOT the venue occasion enum) — Iris reasons over them in-prompt. If BE later wants these as a closed enum, align then.",
+      "Every venue includes at least one non-alcoholic EQ-pick (tags include 'EQ-pick','non-alcoholic').",
+      "category: cocktail | mocktail | food | bottle | dessert ; serves: '1' | '2-3' | '3-4'",
+      "_confidence/_sources at bottom note grounding. 'researched' = real named item; 'plausible' = realistic placeholder consistent with concept (flag to verify)."
+    ]
+  },
+  "h-club-scbd": [
+    {
+      "id": "hclub-001",
+      "name": "Bottle Service (e.g. premium whisky) + Parade",
+      "category": "bottle",
+      "description": "The signature H Club experience — a bottle arrives with a full parade; how a big celebration holds a table and gets looked after on a packed night.",
+      "price_idr": 2000000,
+      "serves": "3-4",
+      "good_for": [
+        "big celebration",
+        "milestone",
+        "bachelor party",
+        "holding a table"
+      ],
+      "tags": [
+        "signature",
+        "spectacle",
+        "premium",
+        "group"
+      ]
+    },
+    {
+      "id": "hclub-002",
+      "name": "Signature Cocktail",
+      "category": "cocktail",
+      "description": "Well-crafted cocktails with good variety — the standard order on the floor or at a booth.",
+      "price_idr": 150000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "group-celebration",
+        "after-work"
+      ],
+      "tags": [
+        "crowd-pleaser",
+        "signature"
+      ]
+    },
+    {
+      "id": "hclub-003",
+      "name": "First-Drink-Charge Entry Drink",
+      "category": "cocktail",
+      "description": "Comes with the entry/FDC — the budget-aware way in: one drink included rather than committing to a bottle.",
+      "price_idr": 300000,
+      "serves": "1",
+      "good_for": [
+        "budget guest",
+        "tourist",
+        "first visit"
+      ],
+      "tags": [
+        "value",
+        "entry"
+      ]
+    },
+    {
+      "id": "hclub-004",
+      "name": "Zero / Soft Drink",
+      "category": "mocktail",
+      "description": "For the non-drinker or designated driver — keeps them in the round; the spectacle and pre-midnight live band carry the night without alcohol.",
+      "price_idr": 36000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick",
+        "value"
+      ]
+    },
+    {
+      "id": "hclub-005",
+      "name": "Bar Snack / Sharing Bites",
+      "category": "food",
+      "description": "Light bites for a booth — the pre-midnight lounge window is when a group actually eats before the club energy peaks.",
+      "price_idr": 120000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "grazing",
+        "early evening"
+      ],
+      "tags": [
+        "shareable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "hclub-006",
+      "name": "Weekday Free-Flow Cocktail Promo (Sun-Wed)",
+      "category": "cocktail",
+      "description": "The smart-value play on a weekday — free-flow cocktails for a set price; point budget groups here instead of bottles.",
+      "price_idr": 150000,
+      "serves": "1",
+      "good_for": [
+        "budget group",
+        "weekday night",
+        "value-seeker"
+      ],
+      "tags": [
+        "value",
+        "promo",
+        "crowd-pleaser"
+      ]
+    }
+  ],
+  "h-social-club-scbd": [
+    {
+      "id": "hsocial-001",
+      "name": "Gimmick Cocktail (theatrical signature)",
+      "category": "cocktail",
+      "description": "The H Social signature — cocktails served in quirky, photo-ready ways; 'the thing to order' and a built-in wow moment.",
+      "price_idr": 160000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "content-driven moment",
+        "group-celebration"
+      ],
+      "tags": [
+        "signature",
+        "instagrammable",
+        "theatrical"
+      ]
+    },
+    {
+      "id": "hsocial-002",
+      "name": "Tequila Bar Flight",
+      "category": "cocktail",
+      "description": "From the dedicated Tequila Bar — a flight to share for a group that wants to make a night of it.",
+      "price_idr": 250000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "after-work",
+        "spirit-lover"
+      ],
+      "tags": [
+        "signature",
+        "shareable",
+        "premium"
+      ]
+    },
+    {
+      "id": "hsocial-003",
+      "name": "Classic Sing-Along Cocktail",
+      "category": "cocktail",
+      "description": "An approachable pour for the RnB/Top-40 sing-along crowd — easy drinking while the room sings together.",
+      "price_idr": 140000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "catch-up-conversation",
+        "after-work"
+      ],
+      "tags": [
+        "crowd-pleaser",
+        "approachable"
+      ]
+    },
+    {
+      "id": "hsocial-004",
+      "name": "Fresh Mocktail",
+      "category": "mocktail",
+      "description": "For the non-drinker — the singalong, band and theatrical presentation are the real draw, so nobody's left out.",
+      "price_idr": 75000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick"
+      ]
+    },
+    {
+      "id": "hsocial-005",
+      "name": "Sharing Bites Platter",
+      "category": "food",
+      "description": "Easy grazing for a table early on before the room peaks.",
+      "price_idr": 120000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "grazing",
+        "catch-up-conversation"
+      ],
+      "tags": [
+        "shareable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "hsocial-006",
+      "name": "Bottle Service",
+      "category": "bottle",
+      "description": "Only if the group's going big — anchors a table for a larger celebration; otherwise the gimmick cocktails are the move.",
+      "price_idr": 1800000,
+      "serves": "3-4",
+      "good_for": [
+        "big celebration",
+        "milestone",
+        "holding a table"
+      ],
+      "tags": [
+        "premium",
+        "group"
+      ]
+    }
+  ],
+  "lil-tiger-pik": [
+    {
+      "id": "liltiger-001",
+      "name": "Affordable Signature Cocktail",
+      "category": "cocktail",
+      "description": "Budget-friendly Gen-Z clubbing pour — the standard order to keep the night going without the wallet crying.",
+      "price_idr": 95000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "group-celebration",
+        "young crowd"
+      ],
+      "tags": [
+        "value",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "liltiger-002",
+      "name": "Shareable Pitcher / Tower",
+      "category": "cocktail",
+      "description": "The group move for a young birthday table — shareable and affordable, gets the round going.",
+      "price_idr": 250000,
+      "serves": "3-4",
+      "good_for": [
+        "birthday",
+        "group-celebration",
+        "young crowd"
+      ],
+      "tags": [
+        "shareable",
+        "value",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "liltiger-003",
+      "name": "Beer Bucket",
+      "category": "bottle",
+      "description": "Classic affordable group order for the dancefloor crowd.",
+      "price_idr": 200000,
+      "serves": "3-4",
+      "good_for": [
+        "group-celebration",
+        "casual",
+        "young crowd"
+      ],
+      "tags": [
+        "shareable",
+        "value"
+      ]
+    },
+    {
+      "id": "liltiger-004",
+      "name": "Soft Drink / Mocktail",
+      "category": "mocktail",
+      "description": "For the non-drinker in a young group — the music and dancefloor are the point; easy to stay in the round.",
+      "price_idr": 45000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick",
+        "value"
+      ]
+    },
+    {
+      "id": "liltiger-005",
+      "name": "Bar Snacks",
+      "category": "food",
+      "description": "Simple late-night bites to keep a dancing group going.",
+      "price_idr": 70000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "grazing",
+        "late-night"
+      ],
+      "tags": [
+        "shareable",
+        "value"
+      ]
+    },
+    {
+      "id": "liltiger-006",
+      "name": "Table Reservation Package",
+      "category": "bottle",
+      "description": "Anchors a birthday group on a dancefloor-first club; affordable table package rather than premium bottles.",
+      "price_idr": 1000000,
+      "serves": "3-4",
+      "good_for": [
+        "birthday",
+        "group-celebration",
+        "holding a table"
+      ],
+      "tags": [
+        "group",
+        "value"
+      ]
+    }
+  ],
+  "ambyar-senayan": [
+    {
+      "id": "ambyar-001",
+      "name": "Nasi Goreng",
+      "category": "food",
+      "description": "The reviewer-praised dish here — solid Indonesian comfort food to share between dangdut sets.",
+      "price_idr": 70000,
+      "serves": "1",
+      "good_for": [
+        "any occasion",
+        "grazing",
+        "late-night"
+      ],
+      "tags": [
+        "signature",
+        "crowd-pleaser",
+        "comfort-food"
+      ]
+    },
+    {
+      "id": "ambyar-002",
+      "name": "House Cocktail",
+      "category": "cocktail",
+      "description": "Decent, approachable cocktail (reviewer-approved) — the music and saweran are the experience, drinks keep it going.",
+      "price_idr": 110000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "group-celebration",
+        "dangdut night"
+      ],
+      "tags": [
+        "approachable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "ambyar-003",
+      "name": "Saweran Token / Tip for Performers",
+      "category": "food",
+      "description": "NOT food/drink but the cultural heart of the night — how you join in and shower the dangdut singers; Iris explains it warmly as participation, not an upsell.",
+      "price_idr": 50000,
+      "serves": "1",
+      "good_for": [
+        "dangdut night",
+        "joining in",
+        "celebration"
+      ],
+      "tags": [
+        "cultural",
+        "signature",
+        "participation"
+      ]
+    },
+    {
+      "id": "ambyar-004",
+      "name": "Fresh Mocktail / Soft Drink",
+      "category": "mocktail",
+      "description": "For the non-drinker — a reviewer specifically enjoyed Ambyar sober; the live dangdut and saweran carry it.",
+      "price_idr": 50000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick",
+        "value"
+      ]
+    },
+    {
+      "id": "ambyar-005",
+      "name": "Shisha",
+      "category": "food",
+      "description": "A common add-on for a relaxed group settling in for the night.",
+      "price_idr": 150000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "relaxed group"
+      ],
+      "tags": [
+        "shareable",
+        "add-on"
+      ]
+    },
+    {
+      "id": "ambyar-006",
+      "name": "Shareable Snack Platter",
+      "category": "food",
+      "description": "Simple bites for a table — menu is smaller than other HW venues, so keep food simple.",
+      "price_idr": 90000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "grazing"
+      ],
+      "tags": [
+        "shareable",
+        "crowd-pleaser"
+      ]
+    }
+  ],
+  "livehouse-kemang": [
+    {
+      "id": "lhkemang-001",
+      "name": "House Cocktail",
+      "category": "cocktail",
+      "description": "Affordable, easy-drinking cocktail for a live-music sing-along night — nothing fussy.",
+      "price_idr": 95000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "after-work",
+        "catch-up-conversation"
+      ],
+      "tags": [
+        "approachable",
+        "value",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "lhkemang-002",
+      "name": "Beer Bucket / Combo",
+      "category": "bottle",
+      "description": "The affordable group order while the band plays — good value to share.",
+      "price_idr": 250000,
+      "serves": "3-4",
+      "good_for": [
+        "group-celebration",
+        "birthday",
+        "budget group"
+      ],
+      "tags": [
+        "shareable",
+        "value"
+      ]
+    },
+    {
+      "id": "lhkemang-003",
+      "name": "Birthday Live-Chat Screen Shout-Out",
+      "category": "food",
+      "description": "NOT a menu item but the signature 'make it special' move — flash a birthday message on the big stage screen via the Live Chat feature; Iris offers it proactively, free.",
+      "price_idr": 0,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "celebration",
+        "make it special"
+      ],
+      "tags": [
+        "signature",
+        "EQ-care",
+        "free"
+      ]
+    },
+    {
+      "id": "lhkemang-004",
+      "name": "Fresh Mocktail",
+      "category": "mocktail",
+      "description": "For the non-drinker — the live band and sing-along are the draw, so it's an easy include.",
+      "price_idr": 55000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick",
+        "value"
+      ]
+    },
+    {
+      "id": "lhkemang-005",
+      "name": "Sharing Snacks / Finger Food",
+      "category": "food",
+      "description": "Easy grazing for a table early before the DJ takes over.",
+      "price_idr": 85000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "grazing",
+        "after-work"
+      ],
+      "tags": [
+        "shareable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "lhkemang-006",
+      "name": "Rice Bowl",
+      "category": "food",
+      "description": "A filling option for someone who wants real food with the music.",
+      "price_idr": 65000,
+      "serves": "1",
+      "good_for": [
+        "solo",
+        "casual dinner",
+        "after-work"
+      ],
+      "tags": [
+        "filling",
+        "value"
+      ]
+    }
+  ],
+  "helens-night-mart-gunawarman": [
+    {
+      "id": "hnm-001",
+      "name": "DIY Cocktail Kit (mix-your-own)",
+      "category": "cocktail",
+      "description": "THE signature novelty — build your own cocktail from the mart; the interactive reason people come here.",
+      "price_idr": 120000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "novelty night",
+        "young group",
+        "content-driven moment"
+      ],
+      "tags": [
+        "signature",
+        "interactive",
+        "instagrammable"
+      ]
+    },
+    {
+      "id": "hnm-002",
+      "name": "Affordable Spirit / Beer (mart-style)",
+      "category": "bottle",
+      "description": "Pocket-friendly drinks off the mini-mart shelves — the budget-group move.",
+      "price_idr": 140000,
+      "serves": "1",
+      "good_for": [
+        "budget group",
+        "casual",
+        "young crowd"
+      ],
+      "tags": [
+        "value",
+        "casual"
+      ]
+    },
+    {
+      "id": "hnm-003",
+      "name": "Holywings Chicken Wings",
+      "category": "food",
+      "description": "The HW staple, here too — reliable shareable bites for a party-station table.",
+      "price_idr": 75000,
+      "serves": "2-3",
+      "good_for": [
+        "any occasion",
+        "grazing",
+        "group-celebration"
+      ],
+      "tags": [
+        "signature",
+        "shareable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "hnm-004",
+      "name": "Soft Drink / Mocktail",
+      "category": "mocktail",
+      "description": "For the non-drinker — the DIY mart, karaoke, arcade and breakbeat carry the night without alcohol.",
+      "price_idr": 45000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick",
+        "value"
+      ]
+    },
+    {
+      "id": "hnm-005",
+      "name": "Karaoke Room (add-on)",
+      "category": "food",
+      "description": "NOT food but a great group birthday add-on — a karaoke room between sets; novelty that suits the playful vibe.",
+      "price_idr": 300000,
+      "serves": "3-4",
+      "good_for": [
+        "birthday",
+        "group-celebration",
+        "novelty night"
+      ],
+      "tags": [
+        "add-on",
+        "group",
+        "fun"
+      ]
+    },
+    {
+      "id": "hnm-006",
+      "name": "Snack Platter",
+      "category": "food",
+      "description": "Cheap, generous grazing for a young table.",
+      "price_idr": 80000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "grazing"
+      ],
+      "tags": [
+        "shareable",
+        "value"
+      ]
+    }
+  ],
+  "entrecote-frites-jakarta": [
+    {
+      "id": "entrecote-001",
+      "name": "Steak-Frites (the one dish)",
+      "category": "food",
+      "description": "THE whole concept — quality steak with signature sauce, salad, and UNLIMITED free-refill fries. The reason to come.",
+      "price_idr": 185000,
+      "serves": "1",
+      "good_for": [
+        "dinner-first",
+        "date-romantic",
+        "milestone",
+        "birthday"
+      ],
+      "tags": [
+        "signature",
+        "crowd-pleaser",
+        "value"
+      ]
+    },
+    {
+      "id": "entrecote-002",
+      "name": "Extra Fries Refill",
+      "category": "food",
+      "description": "Free refill — frame the bottomless fries as part of the experience, not an add-on.",
+      "price_idr": 0,
+      "serves": "2-3",
+      "good_for": [
+        "any occasion",
+        "grazing"
+      ],
+      "tags": [
+        "signature",
+        "free",
+        "shareable"
+      ]
+    },
+    {
+      "id": "entrecote-003",
+      "name": "Seabass / Fish Option",
+      "category": "food",
+      "description": "The non-steak main — useful for a guest who doesn't eat red meat (though it's still not vegetarian).",
+      "price_idr": 175000,
+      "serves": "1",
+      "good_for": [
+        "dinner-first",
+        "date-romantic",
+        "no-red-meat guest"
+      ],
+      "tags": [
+        "alternative-main"
+      ]
+    },
+    {
+      "id": "entrecote-004",
+      "name": "House Wine (glass)",
+      "category": "bottle",
+      "description": "A glass of wine to make a steak dinner feel like an occasion — gentle, optional elevation.",
+      "price_idr": 120000,
+      "serves": "1",
+      "good_for": [
+        "date-romantic",
+        "milestone",
+        "dinner-first"
+      ],
+      "tags": [
+        "pairing",
+        "grown-up"
+      ]
+    },
+    {
+      "id": "entrecote-005",
+      "name": "Fresh Juice / Soft Drink",
+      "category": "mocktail",
+      "description": "For the non-drinker — it's a restaurant, so a nice juice fits the meal with no awkwardness.",
+      "price_idr": 45000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver",
+        "dinner-first"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick"
+      ]
+    },
+    {
+      "id": "entrecote-006",
+      "name": "Dessert of the Day",
+      "category": "dessert",
+      "description": "The celebratory close — a simple dessert to round off a birthday or anniversary dinner.",
+      "price_idr": 65000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "milestone",
+        "date-romantic"
+      ],
+      "tags": [
+        "celebration",
+        "sweet"
+      ]
+    }
+  ],
+  "yeschef-scbd": [
+    {
+      "id": "yeschef-001",
+      "name": "Chef's Performance Tasting / Set",
+      "category": "food",
+      "description": "The whole point — the interactive chef-performance set where dinner becomes a show; recommend the full experience, not à la carte.",
+      "price_idr": 300000,
+      "serves": "1",
+      "good_for": [
+        "dinner-first",
+        "birthday",
+        "group-celebration",
+        "novelty night"
+      ],
+      "tags": [
+        "signature",
+        "experience",
+        "theatrical"
+      ]
+    },
+    {
+      "id": "yeschef-002",
+      "name": "Live-Action Main (cooked at the table/open kitchen)",
+      "category": "food",
+      "description": "A main finished in front of you — the flipping/plating show is the draw as much as the food.",
+      "price_idr": 180000,
+      "serves": "1",
+      "good_for": [
+        "dinner-first",
+        "date-casual",
+        "content-driven moment"
+      ],
+      "tags": [
+        "signature",
+        "theatrical",
+        "instagrammable"
+      ]
+    },
+    {
+      "id": "yeschef-003",
+      "name": "Signature Cocktail",
+      "category": "cocktail",
+      "description": "A cocktail to match the DJ-and-party energy as dinner escalates.",
+      "price_idr": 150000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "group-celebration",
+        "after-work"
+      ],
+      "tags": [
+        "crowd-pleaser",
+        "party"
+      ]
+    },
+    {
+      "id": "yeschef-004",
+      "name": "Mocktail / Soft Drink",
+      "category": "mocktail",
+      "description": "For the non-drinker — the chef show and DJ carry the fun; easy to stay in the party.",
+      "price_idr": 60000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick"
+      ]
+    },
+    {
+      "id": "yeschef-005",
+      "name": "Sharing Plates",
+      "category": "food",
+      "description": "Plates for the table to share as the night turns into a party.",
+      "price_idr": 120000,
+      "serves": "2-3",
+      "good_for": [
+        "group-celebration",
+        "grazing",
+        "birthday"
+      ],
+      "tags": [
+        "shareable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "yeschef-006",
+      "name": "Celebration Dessert",
+      "category": "dessert",
+      "description": "A dessert moment that fits the party-leaning, performance vibe for a birthday.",
+      "price_idr": 70000,
+      "serves": "1",
+      "good_for": [
+        "birthday",
+        "group-celebration",
+        "milestone"
+      ],
+      "tags": [
+        "celebration",
+        "sweet"
+      ]
+    }
+  ],
+  "atlas-beach-club-bali": [
+    {
+      "id": "atlas-001",
+      "name": "Daybed / Cabana with F&B Credit",
+      "category": "food",
+      "description": "The core booking — a daybed (seats up to 6) with a minimum spend phrased as F&B credit; the group's base for a whole day. Split the credit across the group for value.",
+      "price_idr": 1500000,
+      "serves": "3-4",
+      "good_for": [
+        "group-celebration",
+        "milestone",
+        "tourist",
+        "day-to-night"
+      ],
+      "tags": [
+        "signature",
+        "group",
+        "day-pass"
+      ]
+    },
+    {
+      "id": "atlas-002",
+      "name": "Day Pass + First Drink + Super Club Entry",
+      "category": "cocktail",
+      "description": "The budget-aware way in — admission, a drink, and night Super Club entry bundled; point value-seekers here over a daybed.",
+      "price_idr": 150000,
+      "serves": "1",
+      "good_for": [
+        "tourist",
+        "budget guest",
+        "day-to-night"
+      ],
+      "tags": [
+        "value",
+        "entry",
+        "bundle"
+      ]
+    },
+    {
+      "id": "atlas-003",
+      "name": "Tropical Signature Cocktail",
+      "category": "cocktail",
+      "description": "The poolside-by-day, dancefloor-by-night staple — order during the 7-9 PM happy hour (up to 50% off) for value.",
+      "price_idr": 160000,
+      "serves": "1",
+      "good_for": [
+        "group-celebration",
+        "sunset",
+        "date-casual"
+      ],
+      "tags": [
+        "signature",
+        "instagrammable",
+        "happy-hour"
+      ]
+    },
+    {
+      "id": "atlas-004",
+      "name": "Fresh Coconut / Mocktail",
+      "category": "mocktail",
+      "description": "For the non-drinker, a family day, or kids — the pool, sunset and cultural shows carry the day without alcohol.",
+      "price_idr": 80000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "family",
+        "designated driver",
+        "day-time"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick",
+        "family-friendly"
+      ]
+    },
+    {
+      "id": "atlas-005",
+      "name": "Beachfront Sharing Platter / Sushi",
+      "category": "food",
+      "description": "Long-lunch food with a beach view — for a group settling in for the day across the multiple restaurants.",
+      "price_idr": 250000,
+      "serves": "3-4",
+      "good_for": [
+        "group-celebration",
+        "family",
+        "day-time",
+        "grazing"
+      ],
+      "tags": [
+        "shareable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "atlas-006",
+      "name": "Super Club Bottle Service (night)",
+      "category": "bottle",
+      "description": "For the night-side party at Atlas Super Club — a bottle to anchor a big celebration on the dancefloor (18+ only at night).",
+      "price_idr": 2500000,
+      "serves": "3-4",
+      "good_for": [
+        "bachelor party",
+        "big celebration",
+        "night party"
+      ],
+      "tags": [
+        "premium",
+        "group",
+        "night"
+      ]
+    }
+  ],
+  "_confidence": {
+    "phoenix-pik": "high — named items + prices from multiple reviews",
+    "helens-epicentrum": "medium-high — items real (wings, satay, rice bowls, combos, Chinese beer); prices approximate",
+    "h-club-scbd": "medium-high — FDC/entry/cocktail/bottle/weekday-promo structure from reviews; specific item names are plausible, prices approximate",
+    "h-social-club-scbd": "medium — gimmick cocktails + Tequila Bar are real (carried from H Bar); specific items plausible",
+    "lil-tiger-pik": "medium — affordable Gen-Z pricing is real; specific items plausible placeholders",
+    "ambyar-senayan": "medium-high — nasi goreng + decent cocktails + saweran are researched; shisha/platter plausible",
+    "livehouse-kemang": "medium — Live-Chat shout-out + affordable drinks real; food items plausible",
+    "helens-night-mart-gunawarman": "medium-high — DIY cocktails, mart spirits, karaoke, wings researched; prices approximate",
+    "entrecote-frites-jakarta": "medium-high — one-dish steak-frites + unlimited fries researched (steak ~185k); fish/wine/dessert plausible",
+    "yeschef-scbd": "medium — chef-performance fun-dining concept researched; specific items plausible (very new venue)",
+    "atlas-beach-club-bali": "high — daybed F&B credit, day-pass bundle, happy hour, Super Club all researched; prices vary by season"
+  },
+  "_sources": {
+    "phoenix-pik": [
+      "foodioz.com",
+      "lemon8-app.com",
+      "wanderlog.com"
+    ],
+    "helens-epicentrum": [
+      "wanderlog.com",
+      "top-rated.online",
+      "restaurantguru.com"
+    ],
+    "h-club-scbd": [
+      "jakarta100bars.com",
+      "wanderlog.com"
+    ],
+    "h-social-club-scbd": [
+      "holywings.com/news",
+      "holywings.com/brands/h-social-club"
+    ],
+    "lil-tiger-pik": [
+      "holywings.com/news",
+      "holywings.com/brands/lil-tiger"
+    ],
+    "ambyar-senayan": [
+      "wanderlog.com",
+      "ilovit.com",
+      "holywings.com/news"
+    ],
+    "livehouse-kemang": [
+      "holywings.com/berita",
+      "jakartapartyclub.com"
+    ],
+    "helens-night-mart-gunawarman": [
+      "ilovit.com",
+      "guestlistnow.com",
+      "holywings.com/news"
+    ],
+    "entrecote-frites-jakarta": [
+      "centralparkjakarta.com"
+    ],
+    "yeschef-scbd": [
+      "whatsnewindonesia.com"
+    ],
+    "atlas-beach-club-bali": [
+      "getyourguide.com",
+      "expedia.com",
+      "explorethebali.com",
+      "elsky-bali.com"
+    ]
+  },
+  "phoenix-pik": [
+    {
+      "id": "phoenix-001",
+      "name": "Tower of Fantasy",
+      "category": "cocktail",
+      "description": "The showstopper cocktail — theatrical, towering presentation; the drink for a wow moment or photo.",
+      "price_idr": 180000,
+      "serves": "1",
+      "good_for": [
+        "date-romantic",
+        "birthday",
+        "content-driven moment"
+      ],
+      "tags": [
+        "signature",
+        "instagrammable",
+        "theatrical"
+      ]
+    },
+    {
+      "id": "phoenix-002",
+      "name": "Forefather Negroni",
+      "category": "cocktail",
+      "description": "A bold, smoky negroni twist with toasted rice and spice — for someone who knows their drinks.",
+      "price_idr": 160000,
+      "serves": "1",
+      "good_for": [
+        "after-work",
+        "date-romantic",
+        "spirit-lover"
+      ],
+      "tags": [
+        "signature",
+        "bold",
+        "grown-up"
+      ]
+    },
+    {
+      "id": "phoenix-003",
+      "name": "Phoenix Mocktail (praised non-alcoholic pours)",
+      "category": "mocktail",
+      "description": "The non-drinker's pick — the bar's praised mocktails mean nobody feels left out; you can come just for the room and the show.",
+      "price_idr": 80000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver",
+        "date-romantic"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick",
+        "instagrammable"
+      ]
+    },
+    {
+      "id": "phoenix-004",
+      "name": "Stuffed Phoenix Wingettes",
+      "category": "food",
+      "description": "The signature appetiser — minced-meat-stuffed wings with lapcheong and sweet-sour plum sauce; the opener to share.",
+      "price_idr": 88000,
+      "serves": "2-3",
+      "good_for": [
+        "any occasion",
+        "grazing",
+        "table starter"
+      ],
+      "tags": [
+        "signature",
+        "shareable"
+      ]
+    },
+    {
+      "id": "phoenix-005",
+      "name": "Tender Wagyu Beef Cheek",
+      "category": "food",
+      "description": "The premium main — slow, tender wagyu in beef jus; the dish for a dinner-first date or a celebration that wants to feel special.",
+      "price_idr": 248000,
+      "serves": "1",
+      "good_for": [
+        "date-romantic",
+        "milestone",
+        "dinner-first"
+      ],
+      "tags": [
+        "premium",
+        "signature"
+      ]
+    },
+    {
+      "id": "phoenix-006",
+      "name": "Truffle Mushroom Ravioli",
+      "category": "food",
+      "description": "A richer pasta — works for a vegetarian-leaning guest or anyone wanting something beyond the meat dishes.",
+      "price_idr": 225000,
+      "serves": "1",
+      "good_for": [
+        "date-romantic",
+        "dinner-first",
+        "vegetarian-leaning"
+      ],
+      "tags": [
+        "vegetarian-option"
+      ]
+    }
+  ],
+  "helens-epicentrum": [
+    {
+      "id": "helens-001",
+      "name": "Holywings Signature Chicken Wings",
+      "category": "food",
+      "description": "THE Helen's staple — the wings everyone orders; the 'classic Helen's start' to a celebration.",
+      "price_idr": 75000,
+      "serves": "2-3",
+      "good_for": [
+        "any occasion",
+        "birthday",
+        "first-timers"
+      ],
+      "tags": [
+        "signature",
+        "shareable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "helens-002",
+      "name": "Pork Satay",
+      "category": "food",
+      "description": "A reviewer favourite — flavourful skewers to share (NON-HALAL: contains pork).",
+      "price_idr": 85000,
+      "serves": "2-3",
+      "good_for": [
+        "grazing",
+        "group-celebration"
+      ],
+      "tags": [
+        "shareable",
+        "non-halal",
+        "signature"
+      ]
+    },
+    {
+      "id": "helens-003",
+      "name": "Liquor / Beer / Wine Combo Deal",
+      "category": "bottle",
+      "description": "The affordable group move — Helen's good combo deals are how a budget-minded table drinks together.",
+      "price_idr": 350000,
+      "serves": "3-4",
+      "good_for": [
+        "group-celebration",
+        "birthday",
+        "budget group"
+      ],
+      "tags": [
+        "shareable",
+        "value",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "helens-004",
+      "name": "House Cocktail",
+      "category": "cocktail",
+      "description": "Approachable cocktail for a relaxed live-music night — nothing fussy.",
+      "price_idr": 90000,
+      "serves": "1",
+      "good_for": [
+        "catch-up-conversation",
+        "after-work",
+        "date-casual"
+      ],
+      "tags": [
+        "approachable",
+        "crowd-pleaser"
+      ]
+    },
+    {
+      "id": "helens-005",
+      "name": "Virgin Mojito / Fresh Mocktail",
+      "category": "mocktail",
+      "description": "The non-drinker's pick — keeps everyone included; the food and live music are the real draw anyway.",
+      "price_idr": 55000,
+      "serves": "1",
+      "good_for": [
+        "non-drinker",
+        "designated driver"
+      ],
+      "tags": [
+        "non-alcoholic",
+        "EQ-pick",
+        "value"
+      ]
+    },
+    {
+      "id": "helens-006",
+      "name": "Rice Bowl",
+      "category": "food",
+      "description": "The easy, filling option for someone who wants real food while the band plays.",
+      "price_idr": 65000,
+      "serves": "1",
+      "good_for": [
+        "after-work",
+        "solo",
+        "casual dinner"
+      ],
+      "tags": [
+        "filling",
+        "value"
+      ]
+    }
+  ]
+}

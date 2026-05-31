@@ -1,0 +1,775 @@
+[
+  {
+    "id": "h-club-scbd",
+    "brand": "The H Club",
+    "name": "The H Club SCBD",
+    "city": "Jakarta",
+    "area": "SCBD, South Jakarta",
+    "address": "Jl. Jenderal Sudirman Kav 52-53, SCBD Lot 19, Senayan, Jakarta Selatan 12190",
+    "hours": "Daily from ~20:00; to 03:00 weekdays, ~03:30 weekends. Pre-midnight is lounge/live-band; after midnight is full club.",
+    "category": "nightclub",
+    "concept": "The biggest luxury nightclub in Asia",
+    "vibe_tags": [
+      "spectacle",
+      "high-energy",
+      "premium",
+      "glamorous",
+      "loud",
+      "iconic"
+    ],
+    "best_for": [
+      "birthday",
+      "milestone",
+      "bachelor-bachelorette",
+      "group-celebration",
+      "tourist",
+      "solo",
+      "dinner-first"
+    ],
+    "not_ideal_for": [
+      "date-romantic",
+      "date-casual",
+      "catch-up-conversation"
+    ],
+    "group_size_fit": [
+      "large-group",
+      "small-group"
+    ],
+    "room_feel": "Vast — ~7,000 m2, 2,000+ capacity, 10m ceilings, huge chandeliers, rounded room. Spectacular sound, lasers, smoke, fire effects and massive LED screens; every night feels like a concert event. Dance floor plus booths and a standing bar area.",
+    "music": "Mostly crowd-pleasers — big EDM and Top 40 — shifting when a guest DJ plays. Regularly hosts major international and local DJs and artists (has had Agnez Mo, Noah, Dewa 19, W&W) plus themed nights (Atlas Take Over, Halloween).",
+    "energy_curve": {
+      "early": "Before midnight it's effectively a lounge: live bands playing Indonesian + international songs, dinner orderable, calm enough to talk.",
+      "peak": "After midnight it becomes a packed mega-club — very crowded, peak energy, full light/laser show."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Book a table or sofa to anchor a group — a small party of 6 can feel lost in 2,000 capacity, and table/bottle guests get priority on packed nights."
+    },
+    "capacity_feel": "Built for big nights and big groups. A small group of 6 can feel lost in 2,000 capacity unless they book a table or sofa — which is the recommended way to anchor a group here.",
+    "price_feel": "Premium. Entry / First-Drink-Charge roughly Rp 200-300k (includes one drink); cocktails ~Rp 150k; bottles roughly Rp 1.5-2.5M for non-premium brands. Weekday promos exist (e.g. free-flow cocktail deal Sun-Wed).",
+    "signature": "Bottle service with a full parade on delivery; spectacular laser/light shows; the sheer scale of the room itself.",
+    "the_wow_line": "It's literally the biggest nightclub in Asia — the night IS the venue.",
+    "iris_match_reasoning": "Reach for H Club when the occasion wants SCALE and spectacle — a milestone, a bachelor party, tourists who want the famous Jakarta night, or a big group. The pre-midnight lounge mode is a genuine asset: Iris can pitch dinner + live band early, then the club after midnight, as one arc in one venue. Steer AWAY for a small intimate group or a talk-focused night — that's Helen's or H Social Club. If the group is 6 and still wants H Club, anchor them with a booked table so they don't drown in the room.",
+    "iris_upsell_gate": "Bottle service is genuinely part of the experience here (the parade) AND priority entry/seating goes to bottle tables — so for a celebration going big, framing a bottle as 'how you hold a table and get looked after on a packed night' is honest care, not a pushy upsell. For a budget-conscious guest, point to the FDC entry + weekday free-flow promo instead and don't push bottles.",
+    "iris_eq_notes": "FLAG THE DRESS CODE proactively — it's strictly enforced (men: pants + shoes; women: heels) and guests are denied entry without compliance. That's a care moment, not a footnote. Non-drinker? The pre-midnight live-band/dinner window and the spectacle make it worthwhile without drinking. Gets extremely crowded after midnight — warn guests who dislike crush. Solo guest? Reviews say the floor is welcoming and easy to mingle.",
+    "practical_notes": "Landmark building behind Electronic City in SCBD, impossible to miss at night. Same SCBD complex as H Bar and H Social Club. Smart/stylish dress code, strictly enforced. Crowd is a welcoming mix of Indonesians and foreigners; professional security and floor staff.",
+    "_confidence": {
+      "size / capacity / room_feel": "high — consistent across many independent reviews",
+      "energy_curve (lounge-then-club)": "high — explicitly described by jakarta100bars and review detail",
+      "music / programming": "high",
+      "price_feel (entry/cocktail/bottle)": "medium-high — specific figures from reviews/guides, will vary and 'prices may change'",
+      "dress code": "high — repeatedly noted as strictly enforced",
+      "best_for / reasoning": "high — well-supported by sourced facts"
+    },
+    "_sources": [
+      "jakarta100bars.com",
+      "wanderlog.com",
+      "tripadvisor.com",
+      "evendo.com",
+      "whatsnewindonesia.com"
+    ]
+  },
+  {
+    "id": "h-social-club-scbd",
+    "brand": "H Social Club",
+    "name": "H Social Club SCBD",
+    "aka": "Formerly / evolved from H Bar SCBD — same venue, same address, rebranded 2025",
+    "city": "Jakarta",
+    "area": "SCBD, South Jakarta",
+    "address": "SCBD, Jl. Jenderal Sudirman Kav 52-53, Lot 19, Jakarta Selatan 12190",
+    "hours": "Opens 17:00 ('5 PM till the drinks take control'); live band + DJ build through the night to ~03:00",
+    "category": "livebar",
+    "concept": "Sing-along social bar — RnB, Top 40, Pop & Golden Hits you want to sing to. 'More intimate than a club, more vibrant than a bar.'",
+    "vibe_tags": [
+      "high-energy",
+      "premium",
+      "glamorous",
+      "live-music",
+      "late-night",
+      "conversation-friendly"
+    ],
+    "best_for": [
+      "birthday",
+      "after-work",
+      "group-celebration",
+      "catch-up-conversation"
+    ],
+    "not_ideal_for": [
+      "date-romantic",
+      "solo"
+    ],
+    "group_size_fit": [
+      "small-group",
+      "large-group",
+      "pair"
+    ],
+    "room_feel": "Elegant, modern, deliberately Instagrammable — luxurious, prestigious feel (carried over from its H Bar identity, 'Asia's Most Prestigious Bar'). Energetic like a nightclub but relaxed enough to talk and sing along. Sits between bar and club on purpose.",
+    "music": "Sing-along-led: RnB, Top 40, Pop and Golden Hits — familiar songs the room sings together — plus live band and DJ nightly. (Distinct from sister venue H Club, which runs energetic Bigroom for the dancefloor.)",
+    "energy_curve": {
+      "early": "Opens 5 PM for warm-up and easy conversation; relaxed bar energy, good for talking.",
+      "peak": "Band and DJ lift it into sing-along party energy later; vibrant but still more intimate than the mega-club next door."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Flexible room rather than a mass dancefloor — good for a group that wants to claim a spot and move between talking, singing, and dancing."
+    },
+    "capacity_feel": "Comfortable for small-to-mid groups who want energy without a 2,000-cap club; flexible rather than a giant dancefloor.",
+    "price_feel": "Premium / upper-mid — positioned as upscale and prestigious; cocktail-led pricing.",
+    "signature": "Gimmick cocktails served in quirky, theatrical, photo-ready ways, plus a dedicated Tequila Bar (carried over from H Bar). The sing-along moment is the experiential signature — very content-friendly / Instagrammable.",
+    "the_wow_line": "The room sings together — familiar hits, a live band, and a crowd that turns your night into a singalong.",
+    "iris_match_reasoning": "Reach for H Social Club when the occasion is about the PEOPLE and shared fun — a birthday or group celebration that wants energy and singalong rather than a giant dancefloor. It's the middle ground in the SCBD building: more vibrant than a quiet bar, more intimate than H Club next door. Pick it over H Club when the group is mid-size and wants to actually interact (sing, talk, be together) rather than disappear into a 2,000-cap room; pick it over Helen's when the night should feel more premium and SCBD-glam. Strong for an RnB/Top-40-loving crowd.",
+    "iris_upsell_gate": "The gimmick cocktails and Tequila Bar are the natural elevation and read as fun, not pushy — frame a signature cocktail or a shared round as 'the H Social thing to do.' Bottle service only if the group signals they're going big. The singalong itself is free spectacle, so a budget-conscious group can have a great night on cocktails alone.",
+    "iris_eq_notes": "Non-drinker in the group? The singalong, live band, and theatrical cocktail presentation carry the night without alcohol — lean on the shared-fun angle. Mixed budget? It's a premium room, so be upfront; suggest sharing a signature cocktail rather than rounds. Same SCBD complex as The H Club, so an easy arc: start here for the singalong, move to H Club's dancefloor later. NOTE: smart/stylish SCBD dress expectation — flag proactively if the guest sounds casual, consistent with how we flag dress for H Club.",
+    "practical_notes": "Same Sudirman Kav 52-53 SCBD complex as The H Club — the two are the SCBD pairing (H Club = mega-nightclub / Bigroom; H Social Club = singalong social bar). Evolved from H Bar in 2025; some listings/maps may still say 'H Bar'. A related 'H Show' concept (lip-sync performances) exists in the HW family. Sister H Bar opened in Kuala Lumpur.",
+    "_confidence": {
+      "rebrand (H Bar -> H Social Club, same venue)": "high — HW social post 'H Bar sekarang berubah jadi H Social Club' + Facebook page still carrying H Bar identity at same address",
+      "concept / sing-along / music genres": "high — HW press piece explicitly contrasts H Show vs H Bar vs H Club music",
+      "room_feel / signature (carried from H Bar)": "medium-high — inherited from H Bar facts; H Social Club is new so dedicated third-party reviews are minimal",
+      "price_feel / capacity": "medium — inferred from positioning, no firsthand figures",
+      "best_for / reasoning": "medium-high — reasoned from sourced concept facts"
+    },
+    "_sources": [
+      "holywings.com/berita/3-perbedaan-h-show-h-bar-h-club",
+      "holywings.com/brands/h-social-club",
+      "facebook.com/p/H-bar-SCBD (shows H Bar->H Social identity)",
+      "holywings.com/news (H Bar uniqueness, carried-over facts)"
+    ]
+  },
+  {
+    "id": "helens-epicentrum",
+    "brand": "Helen's",
+    "name": "Helen's Live Bar Epicentrum",
+    "city": "Jakarta",
+    "area": "Epicentrum Walk, Kuningan, South Jakarta",
+    "address": "Jl. Epicentrum Tengah No.2, Karet Kuningan, Kec. Setiabudi, Jakarta Selatan 12940",
+    "hours": "18:00 - 03:00 daily",
+    "category": "livebar",
+    "concept": "The place where celebration feels alive — a live-music bar",
+    "vibe_tags": [
+      "intimate",
+      "live-music",
+      "casual",
+      "conversation-friendly"
+    ],
+    "best_for": [
+      "birthday",
+      "group-celebration",
+      "after-work",
+      "catch-up-conversation"
+    ],
+    "not_ideal_for": [
+      "bachelor-bachelorette",
+      "date-romantic",
+      "client-entertaining"
+    ],
+    "group_size_fit": [
+      "pair",
+      "small-group"
+    ],
+    "room_feel": "Modern-urban decor, comfortable seating, warm low lighting — on the dim side. Reviewers describe it as 'not too big, not too small,' more intimate than the larger Helen's branches.",
+    "music": "Live bands nightly (rock, pop, jazz, blues, soul); a DJ continues after the band finishes. Laid-back-bar energy rather than full nightclub intensity.",
+    "energy_curve": {
+      "early": "Opens 6 PM calm and conversation-friendly; the live band gradually builds the room through the evening.",
+      "peak": "Later in the night a DJ takes over toward the 3 AM close; louder, you may need to raise your voice between sets."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Intimate room — grab a table early while it's quiet enough to talk; it fills and gets loud at peak."
+    },
+    "capacity_feel": "Best for small-to-mid groups of 2-8. Praised as intimate; can get crowded at peak. Not a big-group blowout room.",
+    "price_feel": "Approachable / mid. Around Rp 100-125k per person per reviews; good liquor, beer, and wine combos.",
+    "signature": "Holywings chicken wings, pork satay, rice bowls — casual bites, not a full dinner destination.",
+    "the_wow_line": "The room where celebration just feels easy — live band, wings, a friendly crowd, no pretense.",
+    "iris_match_reasoning": "Reach for Helen's Epicentrum when the occasion is about the people and the music, not the venue being a statement. Classic fit: a birthday for a handful of friends who want live music, easy food, and to actually hear each other early before it gets loud. If the guest signals 'lively but we want to talk' AND the group is small AND budget matters, this beats H Bar (pricier, party-tilted) or H Club (too big for six).",
+    "iris_upsell_gate": "Low-key occasion: don't push bottles or VIP. A round plus wings framed as 'the classic Helen's start' is the right energy. Save aspirational upsell for groups that signal they're going big.",
+    "iris_eq_notes": "Non-drinker in the group? Lean on the food and live music as the reason to be there, not the bar. Mixed budget? This is already the affordable HW room, so no one feels priced out. If the guest mentions kids, health, or pregnancy, gently flag the heavy indoor smoking — it's a real factor here.",
+    "practical_notes": "Parking available, minimart nearby. Halal and non-halal menu (has pork). Heavy indoor smoking. Bag checks at entry can feel strict.",
+    "_confidence": {
+      "vibe_tags": "high",
+      "room_feel": "high",
+      "music": "high",
+      "energy_curve": "medium — inferred from band-then-DJ pattern, not a published schedule",
+      "capacity_feel": "medium-high",
+      "price_feel": "high (relative band; exact prices intentionally not stored)",
+      "best_for / reasoning": "medium-high — reasoned from sourced room facts, not firsthand visits"
+    },
+    "_sources": [
+      "tripadvisor.com",
+      "wanderlog.com",
+      "top-rated.online",
+      "guestlistnow.com",
+      "novacircle.com",
+      "holywings.com"
+    ]
+  },
+  {
+    "id": "phoenix-pik",
+    "brand": "Phoenix",
+    "name": "Phoenix Gastrobar PIK",
+    "city": "Jakarta",
+    "area": "Golf Island, PIK (Pantai Indah Kapuk), North Jakarta",
+    "address": "Rukan Golf Island Boulevard, Jl. Pantai Indah Kapuk No.01, Jakarta Utara 14460",
+    "hours": "~11:00 - 00:00 (open from midday into the night); live music nightly; free-flow cocktail window ~18:00-20:00",
+    "category": "dining",
+    "concept": "Modern gastronomy where experimental cocktails meet upscale dining; classical-meets-modern",
+    "vibe_tags": [
+      "premium",
+      "glamorous",
+      "intimate",
+      "conversation-friendly",
+      "romantic",
+      "food-focused"
+    ],
+    "best_for": [
+      "dinner-first",
+      "date-romantic",
+      "date-casual",
+      "milestone",
+      "birthday",
+      "group-celebration",
+      "client-entertaining"
+    ],
+    "not_ideal_for": [
+      "bachelor-bachelorette"
+    ],
+    "group_size_fit": [
+      "pair",
+      "small-group",
+      "large-group"
+    ],
+    "room_feel": "Three floors of opulent art-deco — reviewers compare it to The Great Gatsby and the Titanic. Signature central fountain, warm dim lighting, copper accents, central AC, lots of Instagrammable corners. Widely called one of the most beautiful / 'most viral' bars in Jakarta.",
+    "music": "Live music nightly (pop, jazz). A gastrobar: relaxed bar atmosphere fused with proper restaurant-quality dining.",
+    "energy_curve": {
+      "early": "From midday and into early evening it's a calm, elegant dining-and-cocktails room — ideal for dinner, dates, and conversation; free-flow cocktail deal runs ~6-8 PM.",
+      "peak": "Evenings get livelier with live music, but it stays a refined gastrobar — not a club; energy tops out at 'buzzy elegant', not 'rowdy'."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Three floors with tables sized for 6, 8, or 10, plus a bar. Spacious — works for an intimate two-top date or a mid-size group dinner."
+    },
+    "capacity_feel": "Flexible — great for a romantic two, and equally good for a group dinner of 6-10 thanks to dedicated larger tables. Reviewers also note it's family- and even pet-friendly.",
+    "price_feel": "Premium but called 'fancy but affordable' by reviewers. Cocktails ~Rp 55-150k; food e.g. wingettes ~88k, truffle ravioli ~225k; free-flow cocktails from ~150k (6-8 PM). Minimum charge applies for groups/dinner booking.",
+    "signature": "The central fountain and art-deco interior itself; experimental/theatrical cocktails (e.g. 'Tower of Fantasy', 'The Precious'); premium steaks; praised unique mocktails.",
+    "the_wow_line": "The room does the work — walk in past the fountain and the night already feels like an occasion before you've ordered.",
+    "iris_match_reasoning": "Reach for Phoenix when the occasion is about looking and feeling special rather than dancing — a date, an anniversary, a dinner-led birthday, or impressing someone. It's the clearest 'dress up and be impressed' pick in the portfolio, and the room itself is the gift. Choose it over Helen's when the night should feel premium and photogenic, and over the clubs entirely when the guest wants dinner and conversation, not a dancefloor. Its 6/8/10 tables also make it a strong upscale GROUP-dinner option, and it can open an arc: dinner here, then the PIK clubs (Golden Tiger / Gold Dragon) next door.",
+    "iris_upsell_gate": "The signature theatrical cocktails and premium steaks are the natural elevation here, and they read as 'the Phoenix experience' rather than a hard sell. The 6-8 PM free-flow cocktail deal is a genuine value to offer a budget-conscious romantic guest — frame it as a smart way to enjoy the room. Mention the group minimum charge upfront for larger bookings so there's no surprise.",
+    "iris_eq_notes": "Strong non-drinker support — reviewers specifically praise the mocktails and note you can come just for the ambience without alcohol; lean on that for a non-drinking guest or a date who doesn't drink. Family/mixed-age celebration? It genuinely works (family- and pet-friendly per reviews), unlike the clubs. For a date, recommend an earlier, calmer slot before the music builds.",
+    "practical_notes": "Sits between Golden Tiger and Gold Dragon PIK (all HW Group) — a full PIK arc is possible: dinner at Phoenix, club next door. Three floors, central AC, free photographer noted by some reviewers. Minimum charge for dinner/group bookings (publicly cited ~Rp 1M weekday / Rp 2M weekend — verify, prices may change).",
+    "_confidence": {
+      "room_feel / interior": "high — overwhelmingly consistent across many firsthand reviews",
+      "live music / gastrobar concept": "high",
+      "energy_curve": "high — multiple reviews describe calm-elegant dining, not club energy",
+      "seating (3 floors, 6/8/10 tables)": "high — stated by firsthand reviewer",
+      "price_feel / free-flow deal": "medium-high — specific figures from reviews; will vary, 'prices may change'",
+      "non-drinker / family-friendly": "high — explicitly praised by reviewers",
+      "best_for / reasoning": "high — well-supported by sourced facts"
+    },
+    "_sources": [
+      "lemon8-app.com (multiple firsthand reviews)",
+      "tripadvisor.com",
+      "chope.co",
+      "trip.com",
+      "holywings.com/brands/phoenix"
+    ]
+  },
+  {
+    "id": "atlas-beach-club-bali",
+    "brand": "Atlas",
+    "name": "Atlas Beach Club",
+    "aka": "Atlas Beach Fest — complex includes Atlas Beach Club (day), Atlas Bikini Club, and Atlas Super Club (night)",
+    "city": "Bali",
+    "area": "Berawa Beach, Canggu (North Kuta)",
+    "address": "Jl. Pantai Berawa No.88, Tibubeneng, Kec. Kuta Utara, Kab. Badung, Bali 80361",
+    "hours": "Beach Club 12:00-00:00 daily (except Nyepi); Bikini Club 14:00-00:00; Super Club 21:00-03:00. Happy hour ~19:00-21:00 (up to 50% off).",
+    "category": "beachclub",
+    "concept": "The biggest beach club in the world — 'calming poolside by day, electric dance floor by night'",
+    "vibe_tags": [
+      "spectacle",
+      "iconic",
+      "beachfront",
+      "premium",
+      "high-energy",
+      "glamorous",
+      "late-night"
+    ],
+    "best_for": [
+      "tourist",
+      "milestone",
+      "birthday",
+      "group-celebration",
+      "bachelor-bachelorette",
+      "date-casual",
+      "dinner-first"
+    ],
+    "not_ideal_for": [
+      "catch-up-conversation",
+      "solo"
+    ],
+    "group_size_fit": [
+      "pair",
+      "small-group",
+      "large-group"
+    ],
+    "room_feel": "Vast ~2.9-hectare (cited up to 30,000 m2) beachfront resort on Berawa Beach: a ~300m infinity pool, multiple pools (infinity, sliding, lagoon), layered decks, cabanas and daybeds facing the ocean, several bars and restaurants, a night market, an HW fashion store, even a rooftop gym and a kids zone with waterslide. Oversized and designed to impress at every turn.",
+    "music": "All-day curated music arc: mellow tropical house in the morning, rising through afternoon live DJs, sax players and dancers, peaking at sunset; at night the energy moves indoors to Atlas Super Club (heavier beats, big DJ sets). Daily Balinese cultural performances (kecak, fire dance), magicians, stilt walkers. Where many international DJs play when in Bali.",
+    "energy_curve": {
+      "early": "Midday-to-afternoon is a calm, luxurious poolside resort — long lunches, families, sun, tropical house. Genuinely relaxed before the crowd builds.",
+      "peak": "Sunset is the peak gather-and-party moment poolside; then night shifts indoors to Atlas Super Club for full nightclub energy until 3 AM."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": true,
+      "best_table_note": "Daybeds/cabanas seat up to 6 and face the ocean; book early for weekends and sunset. Free social areas exist if you don't want to reserve. Split the F&B-credit minimum across the group for best value."
+    },
+    "capacity_feel": "Built for everyone and every group size — couples, families with kids, and big celebration groups all fit. Daybeds cap ~6; larger groups take multiple beds or a cabana.",
+    "price_feel": "Premium but flexible. No-cost social areas + low general admission (~Rp 100-150k, often waived for daybed bookings); daybeds carry a minimum spend phrased as F&B credit (use it or lose it, same day). Day passes bundle a drink + Super Club entry. Happy hour 7-9 PM up to 50% off. Daybed charge runs higher than rival Bali clubs.",
+    "signature": "Being the world's biggest beach club itself; the 300m infinity pool and beachfront daybeds; daily authentic Balinese cultural shows; the seamless day-resort-to-night-club transformation. Hugely Instagrammable.",
+    "the_wow_line": "The world's biggest beach club — a whole day-to-night island experience in one place, with the Berawa sunset as the backdrop.",
+    "iris_match_reasoning": "Atlas is the obvious pick for anyone IN or GOING TO Bali who wants the iconic, must-see experience — tourists, a destination birthday or milestone, a bachelor/ette trip, or a celebration that wants a full day-to-night arc rather than a single venue. Its biggest edge is range: Iris can build an entire day around it (poolside lunch -> sunset -> Super Club at night) without changing location, and it genuinely works for families by day AND a wild group by night. Steer away only for a quiet conversation or a solo wind-down — it's a spectacle, not an intimate room. It's the one non-Jakarta venue Iris should reach for confidently.",
+    "iris_upsell_gate": "The daybed/cabana with F&B credit is the natural and honest upsell — frame it as 'your group's base for the whole day' and suggest splitting the minimum spend across everyone, which is genuine money-saving advice, not a push. Point budget guests to the free social areas + happy hour (7-9 PM, up to 50% off) and the day-pass bundles. Be transparent that minimum spend is use-it-or-lose-it same day and there are no cancellations.",
+    "iris_eq_notes": "Family/mixed-age group? Strong fit by day — kids zone, waterslide, family-friendly until evening; BUT flag the rules: children off the dance floor after 7 PM and out of the beach club area after 9 PM, and Super Club is strictly 18+. Non-drinker? The pool, food, cultural shows and sunset carry the day without alcohol. Manage expectations honestly: reviews are mixed on whether it lives up to the hype — it shines for day-to-night social energy and sunsets, less so if someone expects the wildest party every single night or a tranquil hidden beach. Sun + cocktails: remind guests to hydrate.",
+    "practical_notes": "Berawa Beach, Canggu — easy by car/Grab/Gojek, parking on site. Open daily except Nyepi. Security search on entry. Separate bookings/tickets for Beach Club vs Super Club (no single all-access ticket). No cancellations once booked. Best to arrive before noon for calmer atmosphere and good seats; sunset is busiest.",
+    "_confidence": {
+      "size / sub-venues / facilities": "high — consistent across many sources",
+      "energy_curve (day-resort to night-club)": "high — repeatedly and consistently described",
+      "cultural performances / music arc": "high",
+      "pricing (admission/daybed/happy hour/F&B credit)": "medium-high — multiple sources but figures vary by season/source; 'prices may change'",
+      "kids/age rules (7PM dancefloor, 9PM area, 18+ Super Club)": "high — stated on booking platforms",
+      "mixed-reception honesty": "high — explicitly noted by review sites",
+      "best_for / reasoning": "high — well-supported"
+    },
+    "_sources": [
+      "getyourguide.com",
+      "luxuryescapes.com",
+      "sanctuarybali.com",
+      "bestbeachclubsbali.com",
+      "villamanggala.com",
+      "elsky-bali.com",
+      "explorethebali.com",
+      "expedia.com",
+      "timeout.com"
+    ]
+  },
+  {
+    "id": "ambyar-senayan",
+    "brand": "Ambyar Super Club",
+    "name": "Ambyar Superclub Senayan",
+    "city": "Jakarta",
+    "area": "Senayan Park, Central Jakarta",
+    "address": "Senayan Park, Jl. Gerbang Pemuda No.3, Jakarta Pusat",
+    "hours": "Live music from ~22:00, DJ ~00:00 to 03:00. Reservation recommended.",
+    "category": "nightclub",
+    "concept": "'Dangdut everyday' — premium dangdut & koplo club culture brought into an upscale urban setting",
+    "vibe_tags": [
+      "high-energy",
+      "live-music",
+      "late-night",
+      "loud",
+      "intimate"
+    ],
+    "best_for": [
+      "birthday",
+      "group-celebration",
+      "after-work",
+      "bachelor-bachelorette"
+    ],
+    "not_ideal_for": [
+      "date-romantic",
+      "client-entertaining",
+      "catch-up-conversation",
+      "solo"
+    ],
+    "group_size_fit": [
+      "small-group",
+      "large-group"
+    ],
+    "room_feel": "Modern, energetic, colorful interior with a stage — but compact: capacity ~300, and a firsthand reviewer found it on the small side with a low stage and cramped side seating. An intimate room rather than a vast club. Loud, vibrant, contagious energy.",
+    "music": "The whole point: dangdut and koplo EVERY night (not occasional, as at other clubs), mixed with breakbeat. Live dangdut singers from ~10 PM, DJ from midnight to 3 AM. Features 'saweran' — the traditional practice of tipping/showering the performers — built into the experience.",
+    "energy_curve": {
+      "early": "Builds with live dangdut performances from around 10 PM — interactive, performer-led, sing-and-dance-along.",
+      "peak": "DJ takes over from midnight to 3 AM with koplo/breakbeat; peak energy, packed and loud."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Compact room — reserve ahead, especially for a group. Side-stage seating was called cramped by a reviewer; a proper table is the better call for a celebration."
+    },
+    "capacity_feel": "~300 capacity — works for a small-to-mid group who want to sing and dance together, and can handle a larger celebration, but it's intimate, not a mega-club. Best 'with friends so you can sing and dance together' (reviewer's words).",
+    "price_feel": "Mid / accessible by HW standards. Smaller menu than other HW venues; food simple but good (nasi goreng praised), decent cocktails.",
+    "signature": "Dangdut-everyday concept with live singers and saweran; nightly gimmicks, spectacular lighting, performance surprises. The only HW venue centred on a distinctly Indonesian sound.",
+    "the_wow_line": "Dangdut koplo every single night — the people's music brought into an upscale club, where you sing, dance, and shower the singers with saweran.",
+    "iris_match_reasoning": "Ambyar is the pick when the guest or guest-of-honour loves dangdut/koplo, or wants a distinctly INDONESIAN celebration rather than a generic EDM club night — a birthday for a dangdut-loving friend or parent, a group that wants to sing along to familiar koplo hits, a fun local-culture night for visitors curious about real Indonesian nightlife. It's the only HW venue that offers this, so on any dangdut/koplo/local-music signal it should win outright. Steer away for a romantic date, client entertaining, or anyone wanting a polished quiet evening — it's loud, compact and participatory by design.",
+    "iris_upsell_gate": "Saweran (tipping the performers) is the cultural heart of the night, not an upsell — Iris can explain it warmly as 'how you join in', which delights newcomers. Keep food/drink suggestions simple since the menu is smaller; a shared round and nasi goreng fit the vibe. Don't push premium bottles here; it's an accessible, music-first room.",
+    "iris_eq_notes": "Non-drinker? Easy fit — the music, live performers and saweran ARE the experience; reviewer specifically enjoyed it sober with just a cocktail. Manage expectations honestly: it's compact with imperfect sound and simple food, so set it as an intimate, high-energy dangdut room, NOT a sleek mega-club. If a guest doesn't know dangdut/koplo, gently check it's their taste before recommending — it's a specific, participatory genre, wonderful for fans, not for everyone. Reserve ahead for groups.",
+    "practical_notes": "Senayan Park, Central Jakarta — easy central location. Also in Surabaya (and other HW locations). Opened in the Senopati/Senayan area end of 2024 as the first dangdut-koplo club in an area better known for EDM and exclusivity — a deliberate culture-meets-upscale play.",
+    "_confidence": {
+      "concept (dangdut everyday + saweran)": "high — HW sources + firsthand review + launch coverage",
+      "room_feel (compact, small stage, sound issues)": "high — specific firsthand reviewer detail",
+      "capacity ~300": "high — stated by HW and listing",
+      "music timing (band 10PM, DJ 12-3)": "high — firsthand review",
+      "address (Senayan Park, Gerbang Pemuda No.3)": "high — official HW page",
+      "price_feel / menu": "medium-high — one firsthand review, limited sample",
+      "best_for / reasoning": "medium-high — reasoned from sourced facts"
+    },
+    "_sources": [
+      "wanderlog.com (firsthand review)",
+      "ilovit.com",
+      "holywings.com/news (5 uniqueness)",
+      "holywings.com/brands/ambyar-super-club",
+      "go-stage.com (launch coverage)"
+    ]
+  },
+  {
+    "id": "livehouse-kemang",
+    "brand": "Livehouse",
+    "name": "Livehouse Kemang",
+    "city": "Jakarta",
+    "area": "Kemang, South Jakarta",
+    "address": "Jl. Bangka Raya No.17, Jakarta Selatan",
+    "hours": "Nightly; live band early, transitioning to DJ as the night deepens (typical HW ~ to 03:00).",
+    "category": "livebar",
+    "concept": "Immersive live-music experience — a 'concert-feel' live bar; the green-themed Livehouse brand",
+    "vibe_tags": [
+      "live-music",
+      "high-energy",
+      "casual",
+      "conversation-friendly",
+      "late-night"
+    ],
+    "best_for": [
+      "birthday",
+      "group-celebration",
+      "after-work",
+      "catch-up-conversation"
+    ],
+    "not_ideal_for": [
+      "date-romantic",
+      "client-entertaining",
+      "solo"
+    ],
+    "group_size_fit": [
+      "small-group",
+      "large-group",
+      "pair"
+    ],
+    "room_feel": "Signature green-toned Livehouse look. Clean sound system, a proper dancefloor, but seating laid out so you can still talk without shouting. A reliable, consistent South Jakarta nightlife room — young and energetic rather than stiff.",
+    "music": "Live band every night playing Top 40 hits made for sing-along, then a seamless transition to DJ sets that go deeper as the night runs late. Concert-like touches: light sticks handed out, flash-mob shows — designed to feel like watching a gig, not just background music.",
+    "energy_curve": {
+      "early": "Solid live band opens the night with familiar Top 40 sing-alongs; conversation-friendly seating, warm and social.",
+      "peak": "DJ takes over and the room shifts into deeper, later party energy on the dancefloor."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Seating is arranged so groups can talk over drinks without shouting early on; reserve for a group, weekends draw queues."
+    },
+    "capacity_feel": "Comfortable for small-to-mid groups and a good-sized celebration; built for friends who want music + sing-along together.",
+    "price_feel": "Approachable / mid — known for affordable drinks and a relaxed, good-value night.",
+    "signature": "The 'Live Chat' gimmick — guests text messages from their phones onto the big stage screen (great for a birthday shout-out); light sticks and flash-mob concert moments; the seamless live-band-into-DJ arc.",
+    "the_wow_line": "Live music every night with concert-style touches — and you can flash a birthday message up on the big stage screen.",
+    "iris_match_reasoning": "Reach for Livehouse Kemang when the night is led by LIVE MUSIC and sing-along in Jakarta's most established going-out neighbourhood — a birthday or group celebration for people who want a band and familiar hits, not a DJ-only club or a quiet bar. The Live Chat screen makes it a standout for a birthday shout-out moment. Pick it over Helen's when the guest is specifically in/around Kemang or wants the bigger concert-feel + young crowd; pick it over the clubs when they want music they can sing to and still talk early on. Note the under-30 lean (see eq_notes).",
+    "iris_upsell_gate": "The Live Chat birthday message is a free, delightful 'make it special' moment Iris should offer proactively — it's care, not upsell. Drinks are affordable so keep suggestions to shareable rounds; no need to push premium bottles in this accessible room.",
+    "iris_eq_notes": "Crowd skews young and energetic (some Livehouse/HW venues enforce an under-30 entry lean) — a great fit for a 20-something birthday, but gently check before sending an older group or a guest wanting a mature scene. Non-drinker? The live band, sing-along and Live Chat carry the night without alcohol. Weekends can mean a queue — tell guests to arrive earlier or reserve. Golden Tiger Kemang sits at the same Bangka Raya address, so an easy arc: live music here, club next door.",
+    "practical_notes": "Jl. Bangka Raya No.17, Kemang — Jakarta's long-established nightlife/cafe district. Golden Tiger Kemang is at the same address (Kemang cluster: Livehouse for live music, Golden Tiger for clubbing). Livehouse brand launched Aug 2023 and expanded fast to multiple cities (Kelapa Gading, PIK, BSD/QBig, Semarang, Batam, Pekanbaru).",
+    "_confidence": {
+      "concept (live band -> DJ, concert touches)": "high — HW sources + independent nightlife writeups",
+      "Live Chat feature": "high — stated by HW",
+      "address (Bangka Raya No.17)": "high — official HW page",
+      "under-30 crowd lean": "medium-high — stated by a nightlife site for Kemang; HW enforces this at some venues, verify if it's hard policy here",
+      "room_feel / sound / seating": "medium-high — from nightlife reviews",
+      "price_feel": "medium-high",
+      "best_for / reasoning": "medium-high — reasoned from sourced facts"
+    },
+    "_sources": [
+      "holywings.com/brands/livehouse/livehouse-kemang",
+      "holywings.com/press-release (Livehouse 7 branches, light sticks/flash mob)",
+      "holywings.com/berita (Kemang bars; Live Chat feature)",
+      "jakartapartyclub.com",
+      "novacircle.com",
+      "tiktok.com (livehouse kemang)"
+    ]
+  },
+  {
+    "id": "helens-night-mart-gunawarman",
+    "brand": "Helen's Night Mart",
+    "name": "Helen's Night Mart & Captain Livehouse Gunawarman",
+    "city": "Jakarta",
+    "area": "Gunawarman, Kebayoran Baru, South Jakarta",
+    "address": "Jl. Gunawarman No.44, RT.5/RW.2, Selong, Kec. Kby. Baru, Jakarta Selatan 12110",
+    "hours": "Comes alive late; live music from ~22:00, DJ later, until late/dawn.",
+    "category": "others",
+    "concept": "Indonesia's first DIY cocktail shop — a gas-station / mini-mart themed party station (with Captain Livehouse live music)",
+    "vibe_tags": [
+      "casual",
+      "high-energy",
+      "live-music",
+      "late-night",
+      "loud"
+    ],
+    "best_for": [
+      "birthday",
+      "group-celebration",
+      "after-work",
+      "catch-up-conversation"
+    ],
+    "not_ideal_for": [
+      "date-romantic",
+      "client-entertaining",
+      "solo"
+    ],
+    "group_size_fit": [
+      "small-group",
+      "large-group"
+    ],
+    "room_feel": "A gas-station / mini-mart themed party space — you 'refill' on drinks and food instead of fuel. Colorful, novelty-driven, endlessly Instagrammable photo corners. Two things in one: a 'Party Station' (DIY cocktail mart + breakbeat) and 'Captain Livehouse' (live bands). Also has karaoke rooms and arcade games. Energetic and young rather than polished.",
+    "music": "Live bands from ~10 PM (rock/pop and the Helen's live-bar mix), plus pulsing breakbeat DJ sets — concert-meets-club. Reviewers note once live music starts it's hard to hold a conversation.",
+    "energy_curve": {
+      "early": "Earlier evening is chill/quiet — you can sit, eat, and DIY your cocktails before it fills up.",
+      "peak": "From ~10 PM live music + breakbeat DJ take over; crowded, loud, full party-station energy late into the night."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Minimum-spend to open a table (reviewers found the policy confusing — clarify when booking). Can get overcrowded at peak; reserve for a group."
+    },
+    "capacity_feel": "Built for groups of friends who want novelty and party energy; gets crowded at peak. Not for an intimate or quiet setting.",
+    "price_feel": "Marketed as budget-friendly / pocket-friendly (DIY cocktails, accessible spirits) BUT firsthand reviews flag some steep individual prices (e.g. a Heineken pint ~Rp 140k) and a confusing minimum-spend. Net: accessible concept, but check prices.",
+    "signature": "The DIY cocktail mart — craft your own drinks, the core novelty and Indonesia's first. Gas-station theming, karaoke rooms, arcade games, breakbeat. Pure content/novelty.",
+    "the_wow_line": "Indonesia's first DIY cocktail mart — a gas-station-themed party station where you mix your own drinks, sing karaoke, and the night runs on breakbeat.",
+    "iris_match_reasoning": "Reach for Helen's Night Mart when the occasion wants NOVELTY and fun on a budget for a young group — a casual birthday, a group that wants something different and Instagrammable, friends who'd enjoy building their own cocktails, karaoke and arcade between sets. It's the playful, unpretentious option, distinct from the polished venues. Pick it over Helen's Live Bar Epicentrum when the guest specifically wants the gas-station/DIY novelty and party-station energy rather than a straight live-music bar. Steer away for anything romantic, formal, or conversation-focused — it's loud and chaotic by design once the music starts.",
+    "iris_upsell_gate": "The DIY cocktail experience IS the draw and it's affordable — frame it as the fun thing to do, not an upsell. Karaoke rooms are a great group add-on for a birthday. Be UPFRONT about the minimum-spend to open a table (reviewers found it confusing) so the group isn't surprised — transparency here is care.",
+    "iris_eq_notes": "Manage expectations honestly: the concept is fun and viral, but firsthand reviews flag inconsistent service, overcrowding, sound issues and the confusing min-spend — set it as a playful novelty night, not a slick experience. Some reviewers were pushed for name/phone at the door — worth a heads-up. Non-drinker? The DIY mart, karaoke, arcade and live music carry the night without alcohol. Once live music starts (~10 PM) it's hard to talk, so for a chat-first start suggest arriving earlier.",
+    "practical_notes": "Jl. Gunawarman No.44, Kebayoran Baru — South Jakarta, close to other music/drinks spots (easy bar-hop). Distinct from Helen's LIVE BAR (Epicentrum) — different sub-concept under the Helen's umbrella. Helen's Night Mart also in other cities (Sunter, Citra 6, Tanjung Duren, plus Surabaya, Bandung, Makassar).",
+    "_confidence": {
+      "concept (DIY cocktail mart, gas-station, karaoke/arcade, breakbeat)": "high — HW + multiple independent reviews",
+      "address (Gunawarman No.44)": "high",
+      "dual format (Night Mart + Captain Livehouse)": "high — listing + HW naming",
+      "negatives (service/crowding/min-spend/sound/door name-phone)": "high — repeated across firsthand reviews",
+      "price_feel": "medium-high — 'budget' marketing vs specific steep prices in reviews; verify, 'prices may change'",
+      "best_for / reasoning": "medium-high — reasoned from sourced facts"
+    },
+    "_sources": [
+      "ilovit.com",
+      "guestlistnow.com",
+      "wanderlog.com",
+      "top-rated.online",
+      "holywings.com/news (gas station Gunawarman)"
+    ]
+  },
+  {
+    "id": "lil-tiger-pik",
+    "brand": "Lil Tiger",
+    "name": "Lil Tiger PIK",
+    "city": "Jakarta",
+    "area": "Golf Island, PIK, North Jakarta",
+    "address": "Rukan Golf Island Boulevard, Jl. Pantai Indah Barat No.01, Jakarta Utara",
+    "hours": "21:00 - 04:00",
+    "category": "nightclub",
+    "concept": "The first Gen Z nightclub in Indonesia — ONLY under-30s allowed (valid ID required)",
+    "vibe_tags": [
+      "high-energy",
+      "late-night",
+      "loud",
+      "casual"
+    ],
+    "best_for": [
+      "birthday",
+      "group-celebration",
+      "bachelor-bachelorette",
+      "solo"
+    ],
+    "not_ideal_for": [
+      "date-romantic",
+      "client-entertaining",
+      "catch-up-conversation"
+    ],
+    "group_size_fit": [
+      "small-group",
+      "large-group",
+      "solo"
+    ],
+    "room_feel": "Purpose-built Gen-Z nightclub — every detail aimed at a young crowd. Because entry is strictly under-30, the room is uniformly young, so the vibe feels 'connected' and unselfconscious (HW's pitch: easier to talk to peers, express yourself without feeling awkward). Pure dancefloor club energy.",
+    "music": "DJ-led, up-to-date electric/EDM playlists and hard-dance/hardstyle event nights; top club DJs keeping the floor moving till morning. Not a live-band venue.",
+    "energy_curve": {
+      "early": "Opens 9 PM; early is warm-up before the floor fills.",
+      "peak": "Late-night peak — DJ-driven, packed dancefloor energy through to the 4 AM close."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Reserve a table for a group celebration; it's a dancefloor-first club so a table anchors a birthday group."
+    },
+    "capacity_feel": "Built for young groups who want to dance; also fine solo (the peer-group concept makes it easy to mingle). Not for a quiet or mixed-age setting.",
+    "price_feel": "Affordable / accessible — explicitly positioned as budget-friendly Gen-Z clubbing ('party without making your wallet cry').",
+    "signature": "The under-30-only door policy itself — a uniformly young, peer-group crowd; up-to-the-minute DJ sets and hard-dance event nights. Marketed partly as a place to meet people your own age.",
+    "the_wow_line": "Indonesia's first Gen-Z-only nightclub — everyone's under 30, so the whole room is your crowd.",
+    "iris_match_reasoning": "Reach for Lil Tiger when the guest and group are YOUNG (under 30) and want a pure, affordable, DJ-driven dancefloor night with their own generation — a 20-something birthday, a young friend group, a hard-dance/EDM lover. The under-30 door is the differentiator: it guarantees a peer-group crowd, which is the whole appeal. Pick it over H Club when the group wants affordable, exclusively-young energy rather than scale/spectacle; over Helen's Night Mart when they want a real club dancefloor rather than the gas-station novelty. In the PIK cluster (near Phoenix / Gold Dragon / Golden Tiger), so it can cap a PIK night.",
+    "iris_upsell_gate": "Affordable by design — keep it light: a table to anchor a birthday group, shareable rounds. Don't push premium bottles; the appeal is accessible Gen-Z clubbing.",
+    "iris_eq_notes": "CRITICAL HARD RULE: strictly UNDER 30 ONLY, valid ID required, no exceptions — Iris MUST proactively check the group's age fits before recommending, and must NOT suggest it for anyone 30+ or a mixed-age group (they'll be denied at the door). This is the single most important flag on this venue. Non-drinker? Affordable, music/dancefloor-led, so fine without alcohol. Solo guest who's young? Genuinely works — the peer-group concept is built for meeting people.",
+    "practical_notes": "Golf Island, PIK (North Jakarta) — same PIK entertainment zone as Phoenix, Gold Dragon and Golden Tiger. Also a Lil Tiger in Tangerang (QBig) and an LTX/Lil Tiger X concept at SCBD. Under-30 ID enforced strictly.",
+    "_confidence": {
+      "concept (Gen Z, under-30-only, ID enforced)": "high — HW brand pages + multiple sources, consistently stated",
+      "address / hours (Golf Island PIK, 21:00-04:00)": "high — official HW page",
+      "music (DJ/EDM/hard-dance)": "high",
+      "price_feel (affordable)": "high — repeatedly stated",
+      "room_feel / crowd feel": "medium-high — from HW framing + social, limited deep third-party review",
+      "best_for / reasoning": "high — the under-30 rule makes matching unusually clear-cut"
+    },
+    "_sources": [
+      "holywings.com/brands/lil-tiger",
+      "holywings.com/brands/lil-tiger/lil-tiger-pik",
+      "holywings.com/news (5 reasons)",
+      "tiktok.com (Lil Tiger PIK Gen Z)"
+    ]
+  },
+  {
+    "id": "entrecote-frites-jakarta",
+    "brand": "Entrecote & Frites",
+    "name": "Entrecote & Frites (Central Park)",
+    "city": "Jakarta",
+    "area": "Central Park Mall, West Jakarta",
+    "address": "Central Park Mall, PAV-02, Jakarta",
+    "hours": "Mall dining hours (verify current).",
+    "category": "dining",
+    "concept": "Paris-inspired one-dish steakhouse — steak + signature sauce + salad + unlimited fries (free refill)",
+    "vibe_tags": [
+      "food-focused",
+      "romantic",
+      "intimate",
+      "casual",
+      "conversation-friendly"
+    ],
+    "best_for": [
+      "dinner-first",
+      "date-romantic",
+      "date-casual",
+      "milestone",
+      "birthday",
+      "group-celebration",
+      "catch-up-conversation"
+    ],
+    "not_ideal_for": [
+      "bachelor-bachelorette",
+      "after-work"
+    ],
+    "group_size_fit": [
+      "pair",
+      "small-group",
+      "large-group"
+    ],
+    "room_feel": "Warm, inviting room balancing elegance with comfort — thoughtful lighting and décor designed to suit both an intimate dinner and a celebration. A proper restaurant, not a bar/club — calm and conversation-friendly.",
+    "music": "Restaurant ambiance (no live-band/DJ programming as the core draw); the food is the focus.",
+    "energy_curve": {
+      "early": "Calm, elegant sit-down dining throughout — the experience is consistent, a meal rather than a building-energy night.",
+      "peak": "Stays a restaurant; no late-night club shift. Best understood as a dinner destination."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": false,
+      "has_outdoor": false,
+      "best_table_note": "Restaurant seating; easy for a two-top date or a group dinner. Inside Central Park Mall, so convenient and accessible."
+    },
+    "capacity_feel": "Works for a couple, a small group, or a larger group dinner — a flexible dining room.",
+    "price_feel": "Accessible for a steakhouse — the one-dish format (steak, sauce, salad, unlimited free-refill fries) keeps it focused and good-value rather than fine-dining-expensive.",
+    "signature": "The single-dish discipline: a quality steak with signature sauce, salad, and UNLIMITED free-refill fries. Paris bistro inspiration; clarity and consistency are the brand's whole point.",
+    "the_wow_line": "A Paris-style one-dish steakhouse — they do steak-frites, do it well, and the fries never stop.",
+    "iris_match_reasoning": "The pick when the night is a MEAL, not a party — a dinner-first occasion, a relaxed date, a calm birthday or milestone dinner, or guests (older relatives, non-clubbers) who want to eat well and talk. It's the most straightforwardly 'dinner' venue in the set: where Phoenix is an opulent gastrobar that becomes a scene, Entrecote is a focused, good-value steakhouse meal. Reach for it on any eat-first / food-focused signal, especially in/near West Jakarta (Central Park). Can open an arc: dinner here, then on to nightlife elsewhere.",
+    "iris_upsell_gate": "One-dish concept means little to upsell and that's the charm — frame the unlimited fries and signature sauce as the experience. For a celebration, a dessert or a round of drinks is a gentle, honest add-on; no pressure.",
+    "iris_eq_notes": "Excellent default for MIXED-AGE or non-clubbing groups who'd be miserable at a club — calm, seated, conversation-friendly. Non-drinker? Totally fine; it's a restaurant, not a bar. Vegetarian caveat: it's a one-dish STEAK concept, so a strict vegetarian/vegan has limited options — flag and suggest a different venue if the guest-of-honour doesn't eat meat. Good for a date where the point is talking over a nice meal.",
+    "practical_notes": "Inside Central Park Mall (PAV-02), West Jakarta — convenient, accessible, valet/mall parking. A focused single-dish concept. NOTE: do not confuse with unrelated Jakarta steak-frites spots like 'L'Entrecote by Bouchon' (different operator) — this record is the HW Central Park Entrecote & Frites only.",
+    "_confidence": {
+      "concept (one-dish steak-frites, unlimited fries, Paris-inspired)": "high — official Central Park Mall tenant page",
+      "location (Central Park Mall PAV-02)": "high",
+      "room_feel / ambiance": "medium-high — from official description; limited independent reviews (newer/niche venue)",
+      "price_feel": "medium — inferred from one-dish value format; verify exact prices, 'prices may change'",
+      "hours": "low — verify",
+      "best_for / reasoning": "medium-high — reasoned from a clear, well-defined concept"
+    },
+    "_sources": [
+      "centralparkjakarta.com (official tenant page)",
+      "holywings.com/brands/entrecote-frites"
+    ]
+  },
+  {
+    "id": "yeschef-scbd",
+    "brand": "YesChef!",
+    "name": "YesChef! SCBD",
+    "city": "Jakarta",
+    "area": "SCBD / Senayan, South Jakarta",
+    "address": "RT.5/RW.1, Senayan, Jakarta Selatan (SCBD area — verify exact unit)",
+    "hours": "Dinner into the night; verify current (soft-opened Oct 2025).",
+    "category": "dining",
+    "concept": "The first 'fun dining' experience in Indonesia — dinner as a show: chefs perform, live DJ, the meal turns into a party",
+    "vibe_tags": [
+      "food-focused",
+      "spectacle",
+      "high-energy",
+      "live-music",
+      "conversation-friendly"
+    ],
+    "best_for": [
+      "dinner-first",
+      "birthday",
+      "group-celebration",
+      "milestone",
+      "date-casual",
+      "after-work"
+    ],
+    "not_ideal_for": [
+      "catch-up-conversation",
+      "solo"
+    ],
+    "group_size_fit": [
+      "pair",
+      "small-group",
+      "large-group"
+    ],
+    "room_feel": "A 'dining playground' — explicitly NOT fine dining, but FUN dining. Open-kitchen theatre where chefs cook right in front of you: flipping, plating, joking around, turning fresh ingredients into a show. A live DJ sets the mood, so the energy is contagious and dinner gradually becomes a party. Equal parts tasty and entertaining.",
+    "music": "Live DJ as part of the dining experience (not background) — part of how a meal escalates into a party. Performance is the point.",
+    "energy_curve": {
+      "early": "Starts as an interactive, theatrical dinner — chefs performing, DJ warming the room; lively but you're seated and eating.",
+      "peak": "Dinner 'turns into a party' as the night goes on — higher energy, more of a celebration than a quiet meal."
+    },
+    "seating": {
+      "has_booths": true,
+      "has_bar": true,
+      "has_outdoor": false,
+      "best_table_note": "Limited seats (small venue, reservation-driven at launch) — book ahead. A table near the open kitchen maximises the chef-performance experience."
+    },
+    "capacity_feel": "Best for a pair or a group who want a shared, interactive experience; the performance and energy reward a group celebration. Not for a solo quiet meal.",
+    "price_feel": "Positioned as an experience-led dinner; verify pricing (very new). Frame on the experience, not the bill.",
+    "signature": "The chef performance / open-kitchen theatre and the dinner-into-party arc — the experiential hook is the whole product. Highly shareable/content-friendly.",
+    "the_wow_line": "Not fine dining — FUN dining: the chefs put on a show, the DJ plays, and dinner turns into a party.",
+    "iris_match_reasoning": "Reach for YesChef! when the occasion wants dinner to BE the entertainment — a birthday or group celebration that wants food + show + energy in one, or anyone who finds a normal sit-down dinner too quiet but isn't ready for a full club. It threads the needle between Entrecote (calm meal), Phoenix (elegant gastrobar), and the clubs (pure party): here the meal itself is the party. Strong for a group that wants something novel and interactive in SCBD. Pick it over Phoenix when the guest wants playful/high-energy over elegant/romantic.",
+    "iris_upsell_gate": "The experience itself is the draw, so let it sell — recommend going for the full performance/tasting rather than upselling extras. For a birthday, the celebratory, party-leaning format is naturally special; a round to toast fits without pressure.",
+    "iris_eq_notes": "Non-drinker? The chef show, DJ and food carry the night without alcohol — a good lively-but-not-a-bar option. Manage expectations: it's NEW (soft-opened Oct 2025) and seats are limited, so reserve and treat details as provisional. Not the pick for a guest who wants a quiet, intimate conversation — it's deliberately high-energy. For a date, fine if they want fun/casual, not if they want romantic-and-quiet (send to Phoenix or Entrecote instead).",
+    "practical_notes": "SCBD / Senayan area, South Jakarta. Soft-opened 16 Oct 2025 — a brand-new HW concept, so public info is limited and details should be verified before the demo relies on them. Part of the HW Group family.",
+    "_confidence": {
+      "concept (fun dining, chef performance, DJ, dinner-into-party)": "high — HW feature + firsthand social reviews agree",
+      "location (SCBD/Senayan)": "medium-high — Senayan stated; exact unit to verify",
+      "newness (soft-opened Oct 2025)": "high",
+      "room_feel / capacity (limited seats)": "medium — from launch coverage; venue is new",
+      "price_feel / hours": "low — verify, very new",
+      "best_for / reasoning": "medium-high — concept is clear even if operational details are thin"
+    },
+    "_sources": [
+      "whatsnewindonesia.com (YesChef feature)",
+      "desty.page/yeschef_jkt (official links)",
+      "tiktok.com / instagram (firsthand 'fun dining' reviews)",
+      "holywings.com/brands/yeschef"
+    ]
+  }
+]
